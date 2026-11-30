@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-11-29T16:54:29.382676+00:00",
+  "generated_utc": "2026-11-30T07:56:19.911709+00:00",
   "market_regime": {
     "regime": "neutral",
     "metrics": {
       "pct_declining": 24.0,
-      "median_change_pct": 0.96,
-      "btc_change_pct": 0.95,
-      "avg_funding_pct": -0.0009,
+      "median_change_pct": 1.33,
+      "btc_change_pct": 0.38,
+      "avg_funding_pct": -0.0383,
       "large_decline_count": 5
     },
-    "detected_utc": "2026-11-29T16:54:29.382233+00:00",
+    "detected_utc": "2026-11-30T07:56:19.910949+00:00",
     "previous_regime": "neutral"
   },
   "coins": [
@@ -30,22 +30,6 @@
       "price_acceleration_pct": -14.361300000000002
     },
     {
-      "symbol": "PORTALUSDT",
-      "flagged_utc": "2026-11-28T07:33:22.958325+00:00",
-      "expires_utc": "2026-11-30T07:33:22.958325+00:00",
-      "trigger": "big_move",
-      "all_triggers": [
-        "big_move"
-      ],
-      "last_price": 0.016662,
-      "price_change_24h_pct": 33.4454,
-      "turnover_24h_usd": 226864183.2016,
-      "funding_rate_pct": -0.014011000000000001,
-      "open_interest": 220006378.1,
-      "volume_acceleration": null,
-      "price_acceleration_pct": null
-    },
-    {
       "symbol": "WLFIUSDT",
       "flagged_utc": "2026-11-29T16:54:29.382001+00:00",
       "expires_utc": "2026-12-01T16:54:29.382001+00:00",
@@ -60,22 +44,6 @@
       "open_interest": 1051725459.0,
       "volume_acceleration": 0.7293286691445241,
       "price_acceleration_pct": -0.18549999999999933
-    },
-    {
-      "symbol": "ANTUSDT",
-      "flagged_utc": "2026-11-28T07:33:22.958325+00:00",
-      "expires_utc": "2026-11-30T07:33:22.958325+00:00",
-      "trigger": "volume_acceleration",
-      "all_triggers": [
-        "volume_acceleration"
-      ],
-      "last_price": 91.63,
-      "price_change_24h_pct": 3.7829,
-      "turnover_24h_usd": 87768305.3998,
-      "funding_rate_pct": -0.00522,
-      "open_interest": 724351.808,
-      "volume_acceleration": 4.275320798620467,
-      "price_acceleration_pct": 1.3134000000000001
     },
     {
       "symbol": "XMRUSDT",
@@ -207,19 +175,20 @@
     },
     {
       "symbol": "EVAAUSDT",
-      "flagged_utc": "2026-11-29T16:54:29.382001+00:00",
-      "expires_utc": "2026-12-01T16:54:29.382001+00:00",
-      "trigger": "funding_squeeze",
+      "flagged_utc": "2026-11-30T07:56:19.910651+00:00",
+      "expires_utc": "2026-12-02T07:56:19.910651+00:00",
+      "trigger": "big_move",
       "all_triggers": [
+        "big_move",
         "funding_squeeze"
       ],
-      "last_price": 5.2884,
-      "price_change_24h_pct": 150.4214,
-      "turnover_24h_usd": 194063795.3189,
-      "funding_rate_pct": 0.195164,
-      "open_interest": 3826334.0,
-      "volume_acceleration": 2.1021622253291246,
-      "price_acceleration_pct": 146.3701
+      "last_price": 10.6482,
+      "price_change_24h_pct": 486.0641,
+      "turnover_24h_usd": 314958706.0408,
+      "funding_rate_pct": 0.131247,
+      "open_interest": 2984425.6,
+      "volume_acceleration": 1.6229647860036773,
+      "price_acceleration_pct": 335.6427
     },
     {
       "symbol": "SOXSUSDT",
@@ -239,19 +208,20 @@
     },
     {
       "symbol": "SKHYNIXUSDT",
-      "flagged_utc": "2026-11-29T16:54:29.382001+00:00",
-      "expires_utc": "2026-12-01T16:54:29.382001+00:00",
-      "trigger": "funding_squeeze",
+      "flagged_utc": "2026-11-30T07:56:19.910651+00:00",
+      "expires_utc": "2026-12-02T07:56:19.910651+00:00",
+      "trigger": "volume_acceleration",
       "all_triggers": [
+        "volume_acceleration",
         "funding_squeeze"
       ],
-      "last_price": 880.21,
-      "price_change_24h_pct": 5.8517,
-      "turnover_24h_usd": 19885957.8424,
-      "funding_rate_pct": 0.146539,
-      "open_interest": 43887.534,
-      "volume_acceleration": null,
-      "price_acceleration_pct": null
+      "last_price": 926.87,
+      "price_change_24h_pct": 8.7314,
+      "turnover_24h_usd": 110654995.8303,
+      "funding_rate_pct": -0.10922,
+      "open_interest": 39975.911,
+      "volume_acceleration": 5.564479051361865,
+      "price_acceleration_pct": 2.8797000000000006
     },
     {
       "symbol": "KORUUSDT",
@@ -266,6 +236,54 @@
       "turnover_24h_usd": 16212101.4036,
       "funding_rate_pct": 0.383925,
       "open_interest": 2655483.28,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
+    },
+    {
+      "symbol": "XAUUSDT",
+      "flagged_utc": "2026-11-30T07:56:19.910651+00:00",
+      "expires_utc": "2026-12-02T07:56:19.910651+00:00",
+      "trigger": "volume_acceleration",
+      "all_triggers": [
+        "volume_acceleration"
+      ],
+      "last_price": 3661.17,
+      "price_change_24h_pct": -0.0884,
+      "turnover_24h_usd": 122815953.6872,
+      "funding_rate_pct": 0.0,
+      "open_interest": 20377.04,
+      "volume_acceleration": 6.271514545572749,
+      "price_acceleration_pct": -0.2306
+    },
+    {
+      "symbol": "ANTUSDT",
+      "flagged_utc": "2026-11-30T07:56:19.910651+00:00",
+      "expires_utc": "2026-12-02T07:56:19.910651+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 95.32,
+      "price_change_24h_pct": 3.1378000000000004,
+      "turnover_24h_usd": 34816165.9809,
+      "funding_rate_pct": -0.059062,
+      "open_interest": 768278.452,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
+    },
+    {
+      "symbol": "EULUSDT",
+      "flagged_utc": "2026-11-30T07:56:19.910651+00:00",
+      "expires_utc": "2026-12-02T07:56:19.910651+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 1.152,
+      "price_change_24h_pct": 72.895,
+      "turnover_24h_usd": 21929218.1974,
+      "funding_rate_pct": -2.0,
+      "open_interest": 2827318.3,
       "volume_acceleration": null,
       "price_acceleration_pct": null
     }
