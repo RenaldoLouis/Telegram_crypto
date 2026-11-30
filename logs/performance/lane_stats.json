@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:03:55.806937+00:00",
+  "generated_at": "2026-11-30T00:03:52.535325+00:00",
   "era": "v2 (closed-bar signals, trade_sim, managed trade net of cost)",
   "lanes": [
     "mechanical",
@@ -9,19 +9,19 @@
   "by_signal": {
     "failed_breakout_short": {
       "all": {
-        "n": 105,
-        "prof_pct": 68.6,
-        "net": 0.251
+        "n": 108,
+        "prof_pct": 69.4,
+        "net": 0.275
       },
       "last30": {
         "n": 30,
         "prof_pct": 66.7,
-        "net": 0.253
+        "net": 0.301
       },
       "d30": {
-        "n": 26,
-        "prof_pct": 65.4,
-        "net": 0.224
+        "n": 27,
+        "prof_pct": 66.7,
+        "net": 0.275
       }
     },
     "liquidity_sweep_long": {
@@ -36,9 +36,9 @@
         "net": 0.048
       },
       "d30": {
-        "n": 83,
-        "prof_pct": 53.0,
-        "net": -0.033
+        "n": 82,
+        "prof_pct": 53.7,
+        "net": -0.021
       }
     },
     "range_reversion_long": {
@@ -77,9 +77,9 @@
     },
     "rsi_bounce_long": {
       "all": {
-        "n": 108,
-        "prof_pct": 47.2,
-        "net": -0.171
+        "n": 109,
+        "prof_pct": 46.8,
+        "net": -0.18
       },
       "last30": {
         "n": 30,
@@ -88,38 +88,38 @@
       },
       "d30": {
         "n": 47,
-        "prof_pct": 46.8,
-        "net": -0.206
+        "prof_pct": 44.7,
+        "net": -0.237
       }
     },
     "trend_pullback_short": {
       "all": {
-        "n": 178,
-        "prof_pct": 62.4,
-        "net": 0.157
+        "n": 179,
+        "prof_pct": 62.6,
+        "net": 0.159
       },
       "last30": {
         "n": 30,
-        "prof_pct": 50.0,
-        "net": -0.116
+        "prof_pct": 53.3,
+        "net": -0.096
       },
       "d30": {
-        "n": 84,
-        "prof_pct": 71.4,
-        "net": 0.343
+        "n": 83,
+        "prof_pct": 72.3,
+        "net": 0.349
       }
     }
   },
   "by_direction": {
     "short": {
-      "n": 289,
-      "prof_pct": 65.1,
-      "net": 0.196
+      "n": 293,
+      "prof_pct": 65.5,
+      "net": 0.206
     },
     "long": {
-      "n": 301,
-      "prof_pct": 47.5,
-      "net": -0.188
+      "n": 302,
+      "prof_pct": 47.4,
+      "net": -0.191
     }
   }
 }
