@@ -1,0 +1,157 @@
+{
+  "run_timestamp_utc": "2026-12-01T16:02:03.630791+00:00",
+  "run_tag": "20261201_1602",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "risk_on",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 2,
+    "daily_picks": 0
+  },
+  "setups": [
+    {
+      "symbol": "SOLUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "failed_breakout",
+      "entry_low": 73.23432145,
+      "entry_high": 73.72567855,
+      "stop_loss": 74.62946429,
+      "target_1": 72.61790178,
+      "target_2": 71.18107142,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "failed_breakout_short on 4h: failed breakout of 74.0900, RSI 63.4"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "failed_breakout_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.545,
+      "signal_test_n": 112,
+      "regime": "risk_on",
+      "interest_score": 4.0,
+      "rank": 3,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 12.95,
+          "rsi": 63.36,
+          "macd": 0.54996,
+          "macd_hist": 0.250591,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.9,
+          "range_pct": 7.02
+        },
+        "tf_1h": {
+          "adx": 29.24,
+          "rsi": 63.52,
+          "macd": 0.531294,
+          "macd_hist": -0.014374,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.71,
+          "range_pct": 5.53
+        },
+        "backtested_signal": "failed_breakout_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796140800000,
+        "score": 5,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": true,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "VANAUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "failed_breakout",
+      "entry_low": 0.71036,
+      "entry_high": 0.73484,
+      "stop_loss": 0.9319,
+      "target_1": 0.5154,
+      "target_2": 0.304,
+      "predicted_rr": 0.99,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "failed_breakout_short on 4h: failed breakout of 0.8500, RSI 67.4"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "failed_breakout_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.545,
+      "signal_test_n": 112,
+      "regime": "risk_on",
+      "interest_score": 0.0,
+      "rank": 4,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 38.4,
+          "rsi": 67.4,
+          "macd": 0.039575,
+          "macd_hist": 0.019377,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.18,
+          "range_pct": 55.13
+        },
+        "tf_1h": {
+          "adx": 48.41,
+          "rsi": 64.13,
+          "macd": 0.032148,
+          "macd_hist": 0.007938,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.61,
+          "range_pct": 44.2
+        },
+        "backtested_signal": "failed_breakout_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796140800000,
+        "score": 4,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
