@@ -455,7 +455,8 @@ The Python pre-filter uses rules extracted from the knowledge base to score 50 t
 
 ### 2026-12-03 — Maintainer handover; pre-register a direction control for promotion
 
-- The paper workflow can advance the tournament even when the blend step fails (`if: !cancelled()` on the tournament and commit steps). Public Actions metadata located recent failures at `Record + score the paper book`; the traceback requires authenticated logs. No workflow or frozen rule changed.
+- The paper workflow can advance the tournament even when the blend step fails (`if: !cancelled()` on the tournament and commit steps). Authenticated logs for runs `47000220859` and `47007811467` show `ConnectTimeoutError` to Bybit's public API (klines/funding and instruments-info, respectively). Run `47073883688` succeeded in both scoring steps and updated both scorecards. The reason for the intermittent connection failures is not confirmed. No workflow or frozen rule changed.
+- Verified the standalone `gpt-6.1-sol` Codex model with a read-only probe using synthetic input only; the real monthly review remains due when new facts land.
 - The copied Mac research stores are available on the maintainer host. Use them for re-runs, refresh the required kline windows before harness runs, and keep tracked legacy caches out of research commits.
 - Registered `logs/backtest_reports/prereg_promotion_direction_control_20261203.md` before computing results. It compares each side against random entries in the same symbol and week through the unified simulator. The first read is targeted in one week; no promotion follows from this diagnostic alone.
 
