@@ -1,6 +1,6 @@
-# Paper book for 2026-12-01 (held over the next UTC day) — 10% volatility target
+# Paper book for 2026-12-02 (held over the next UTC day) — 10% volatility target
 
-32 positions · gross 28.5% of capital · net exposure +0.0% · computed 2026-12-02T04:44:53.293891+00:00 · paper only, no orders.
+32 positions · gross 28.5% of capital · net exposure +0.0% · computed 2026-12-03T09:13:54.926004+00:00 · paper only, no orders.
 
 | symbol | side | weight (% of capital) |
 |---|---|---|
