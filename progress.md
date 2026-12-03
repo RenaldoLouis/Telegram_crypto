@@ -453,6 +453,12 @@ The Python pre-filter uses rules extracted from the knowledge base to score 50 t
 
 ## Changelog
 
+### 2026-12-03 — Maintainer handover; pre-register a direction control for promotion
+
+- The paper workflow can advance the tournament even when the blend step fails (`if: !cancelled()` on the tournament and commit steps). Public Actions metadata located recent failures at `Record + score the paper book`; the traceback requires authenticated logs. No workflow or frozen rule changed.
+- The copied Mac research stores are available on the maintainer host. Use them for re-runs, refresh the required kline windows before harness runs, and keep tracked legacy caches out of research commits.
+- Registered `logs/backtest_reports/prereg_promotion_direction_control_20261203.md` before computing results. It compares each side against random entries in the same symbol and week through the unified simulator. The first read is targeted in one week; no promotion follows from this diagnostic alone.
+
 ### 2026-11-17 (night) — Stablecoin supply flows → NO on both tests; options skew recorder started
 
 **Why:** user "go" to "start the skew recorder now and test stablecoin flows meanwhile".
