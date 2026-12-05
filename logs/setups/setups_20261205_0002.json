@@ -1,0 +1,719 @@
+{
+  "run_timestamp_utc": "2026-12-05T00:02:03.891968+00:00",
+  "run_tag": "20261205_0002",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "risk_off",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 10,
+    "daily_picks": 1
+  },
+  "setups": [
+    {
+      "symbol": "ZECUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "failed_breakout",
+      "entry_low": 902.23146435,
+      "entry_high": 924.58853565,
+      "stop_loss": 1003.81089286,
+      "target_1": 845.60933035,
+      "target_2": 732.60821428,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "failed_breakout_short on 4h: failed breakout of 979.6800, RSI 62.3"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "failed_breakout_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.545,
+      "signal_test_n": 112,
+      "regime": "risk_off",
+      "interest_score": 5.0,
+      "rank": 1,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 26.99,
+          "rsi": 62.25,
+          "macd": 37.788139,
+          "macd_hist": 8.955999,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.73,
+          "range_pct": 33.12
+        },
+        "tf_1h": {
+          "adx": 28.4,
+          "rsi": 51.87,
+          "macd": 15.463884,
+          "macd_hist": -2.63342,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.08,
+          "range_pct": 14.51
+        },
+        "backtested_signal": "failed_breakout_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 3,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": true,
+          "oi_trapped": false,
+          "volume": true
+        },
+        "derivs_ok": true
+      },
+      "daily_pick": true,
+      "daily_pick_seq": 1
+    },
+    {
+      "symbol": "BTCUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 45042.6671429,
+      "entry_high": 45524.1328571,
+      "stop_loss": 41305.07857143,
+      "target_1": 48267.14107143,
+      "target_2": 53240.04285714,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 44560.1000 low, RSI 19.7, ADX 34.4"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 14.0,
+      "rank": 3,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 43.77,
+          "rsi": 20.01,
+          "macd": -2984.334665,
+          "macd_hist": -906.516462,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.91,
+          "range_pct": 42.69
+        },
+        "tf_1h": {
+          "adx": 34.43,
+          "rsi": 19.75,
+          "macd": -1681.960782,
+          "macd_hist": -404.225977,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.8,
+          "range_pct": 24.49
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.0461078,
+      "entry_high": 0.0466922,
+      "stop_loss": 0.04247304,
+      "target_1": 0.04934522,
+      "target_2": 0.05425392,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.0434 low, RSI 13.5, ADX 24.2"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 9.0,
+      "rank": 4,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 31.08,
+          "rsi": 22.41,
+          "macd": -0.001502,
+          "macd_hist": -0.000781,
+          "trend": "bearish",
+          "ema20_dist_atr": 3.3,
+          "range_pct": 36.94
+        },
+        "tf_1h": {
+          "adx": 24.21,
+          "rsi": 13.51,
+          "macd": -0.00159,
+          "macd_hist": -0.000799,
+          "trend": "bearish",
+          "ema20_dist_atr": 3.63,
+          "range_pct": 28.96
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 1405.29282145,
+      "entry_high": 1418.86717855,
+      "stop_loss": 1311.68803571,
+      "target_1": 1487.37397322,
+      "target_2": 1612.86392858,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 1347.5600 low, RSI 21.5, ADX 25.2"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 12.0,
+      "rank": 5,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 27.0,
+          "rsi": 29.4,
+          "macd": -41.698307,
+          "macd_hist": -14.966827,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.35,
+          "range_pct": 26.89
+        },
+        "tf_1h": {
+          "adx": 25.15,
+          "rsi": 21.53,
+          "macd": -33.169717,
+          "macd_hist": -14.217135,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.62,
+          "range_pct": 19.39
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.0003283,
+      "entry_high": 0.0003337,
+      "stop_loss": 0.0003103,
+      "target_1": 0.00034653,
+      "target_2": 0.0003724,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.0003 low, RSI 24.7, ADX 24.9"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 0.0,
+      "rank": 6,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 28.96,
+          "rsi": 25.85,
+          "macd": 7e-06,
+          "macd_hist": -2.1e-05,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.32,
+          "range_pct": 131.56
+        },
+        "tf_1h": {
+          "adx": 24.93,
+          "rsi": 24.68,
+          "macd": -2.3e-05,
+          "macd_hist": -1e-06,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.72,
+          "range_pct": 28.72
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 4,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": true,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": false,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "NEARUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 2.89983565,
+      "entry_high": 2.94016435,
+      "stop_loss": 2.65439286,
+      "target_1": 3.11920535,
+      "target_2": 3.45121428,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 2.7910 low, RSI 29.1, ADX 21.6"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 11.0,
+      "rank": 7,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 24.08,
+          "rsi": 45.02,
+          "macd": 0.022643,
+          "macd_hist": -0.029639,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.13,
+          "range_pct": 29.52
+        },
+        "tf_1h": {
+          "adx": 21.61,
+          "rsi": 29.05,
+          "macd": -0.065515,
+          "macd_hist": -0.033542,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.08,
+          "range_pct": 23.28
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 3,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 56.38542855,
+      "entry_high": 57.07457145,
+      "stop_loss": 51.19571429,
+      "target_1": 60.88071428,
+      "target_2": 67.79857142,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 52.5500 low, RSI 14.1, ADX 32.3"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 15.0,
+      "rank": 8,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 34.53,
+          "rsi": 25.25,
+          "macd": -2.486136,
+          "macd_hist": -1.037125,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.93,
+          "range_pct": 38.55
+        },
+        "tf_1h": {
+          "adx": 32.31,
+          "rsi": 14.1,
+          "macd": -2.344979,
+          "macd_hist": -0.797051,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.9,
+          "range_pct": 29.05
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": false,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "TRXUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.26505135,
+      "entry_high": 0.26594865,
+      "stop_loss": 0.25975214,
+      "target_1": 0.26981089,
+      "target_2": 0.27699572,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.2636 low, RSI 20.0, ADX 41.0"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 3.0,
+      "rank": 9,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 53.77,
+          "rsi": 14.13,
+          "macd": -0.005735,
+          "macd_hist": -0.001498,
+          "trend": "bearish",
+          "ema20_dist_atr": 4.0,
+          "range_pct": 12.83
+        },
+        "tf_1h": {
+          "adx": 40.96,
+          "rsi": 20.0,
+          "macd": -0.003849,
+          "macd_hist": -0.001294,
+          "trend": "bearish",
+          "ema20_dist_atr": 3.53,
+          "range_pct": 9.3
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 3,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "WLFIUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.008311,
+      "entry_high": 0.008449,
+      "stop_loss": 0.007505,
+      "target_1": 0.00903625,
+      "target_2": 0.01013,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.0080 low, RSI 17.2, ADX 54.0"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 0.0,
+      "rank": 10,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 48.9,
+          "rsi": 11.78,
+          "macd": -0.002401,
+          "macd_hist": 0.000138,
+          "trend": "bearish",
+          "ema20_dist_atr": 4.54,
+          "range_pct": 109.05
+        },
+        "tf_1h": {
+          "adx": 54.04,
+          "rsi": 17.2,
+          "macd": -0.000679,
+          "macd_hist": -0.0001,
+          "trend": "bearish",
+          "ema20_dist_atr": 3.26,
+          "range_pct": 42.02
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 3,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "XRPUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.72528315,
+      "entry_high": 0.73331685,
+      "stop_loss": 0.63900536,
+      "target_1": 0.79702098,
+      "target_2": 0.90988928,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": true,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.6966 low, RSI 16.3, ADX 43.3"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_off",
+      "interest_score": 9.0,
+      "rank": 12,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 48.64,
+          "rsi": 12.5,
+          "macd": -0.043098,
+          "macd_hist": -0.015381,
+          "trend": "bearish",
+          "ema20_dist_atr": 3.32,
+          "range_pct": 43.0
+        },
+        "tf_1h": {
+          "adx": 43.25,
+          "rsi": 16.28,
+          "macd": -0.029801,
+          "macd_hist": -0.005609,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.48,
+          "range_pct": 28.31
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796428800000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
