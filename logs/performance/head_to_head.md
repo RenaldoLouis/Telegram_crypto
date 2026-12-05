@@ -1,6 +1,6 @@
 # Head-to-Head: Mechanical vs Claude
 
-Total evaluated trades: 1108
+Total evaluated trades: 1109
 Cost model: 0.170% round-trip (fee 0.055% + slippage 0.030% ×2) + funding; net = gross − cost.
 Every expectancy / PF below is the MANAGED trade (50% at T1, BE/+0.3R trail, rest to T2/expiry) — the same definition as unified_backtest (pinned 2026-10-08). win% is the legacy full-position win.
 
@@ -12,7 +12,7 @@ Quality yardstick (2026-10-21, replaced the ≥70% hit-rate bar): **net exp > 0 
 |---|---|---|---|---|---|---|
 | claude | 299 | 32.1% | **39.8% [34–45]** | -0.123 | **-0.195** | 0.67 |
 | mechanical | 54 | 55.6% | **61.1% [48–73]** | +0.011 | **-0.048** | 0.88 |
-| shadow | 619 | 47.5% | **56.2% [52–60]** | +0.037 | **-0.004** | 0.99 |
+| shadow | 620 | 47.6% | **56.3% [52–60]** | +0.038 | **-0.003** | 0.99 |
 | watch | 136 | 34.6% | **50.7% [42–59]** | -0.085 | **-0.124** | 0.72 |
 
 ## WATCH lane — promotion watch (paper-tracked, NOT in the edge book; v2 era only)
@@ -21,7 +21,7 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 
 | watch signal | n | win% | **profitable%** | gross exp (R) | **net exp (R)** | net PF | weeks+ | status |
 |---|---|---|---|---|---|---|---|---|
-| failed_breakout_short | 114 | 64.0% | **71.1% [62–79]** | +0.300 | **+0.282** | 2.06 | 70% | ✅ PROMOTABLE — review for EXECUTE |
+| failed_breakout_short | 115 | 64.3% | **71.3% [62–79]** | +0.301 | **+0.284** | 2.07 | 70% | ✅ PROMOTABLE — review for EXECUTE |
 | trend_pullback_short | 185 | 51.4% | **62.2% [55–69]** | +0.180 | **+0.148** | 1.44 | 54% | ✗ below bar |
 | range_reversion_short | 9 | 33.3% | **66.7% [35–88]** | +0.044 | **+0.022** | 1.06 | 75% | building (9/30) |
 | liquidity_sweep_long | 193 | 38.3% | **49.2% [42–56]** | -0.108 | **-0.175** | 0.68 | 27% | ✗ below bar |
@@ -52,21 +52,21 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 
 ## Eval engine v2 era (post-fix book — the one the quality yardstick is judged on)
 
-n=628 v2-scored trades. Pre-fix records are not comparable.
+n=629 v2-scored trades. Pre-fix records are not comparable.
 
 | source | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|
-| shadow | 619 | **-0.004** | 0.99 | 54% | 56.2% [52–60] | ✗ below bar |
+| shadow | 620 | **-0.003** | 0.99 | 54% | 56.3% [52–60] | ✗ below bar |
 | watch | 9 | **+0.022** | 1.06 | 75% | 66.7% [35–88] | building (9/30) |
 
-_Forward-sample velocity: 9 surfaced v2 trades in 60 days (1.1/week) → ~20 more weeks to n=30 at this rate._
+_Forward-sample velocity: 9 surfaced v2 trades in 61 days (1.0/week) → ~20 more weeks to n=30 at this rate._
 
 | source | signal | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|---|
 | shadow | liquidity_sweep_long | 193 | **-0.175** | 0.68 | 27% | 49.2% [42–56] | ✗ below bar |
 | shadow | trend_pullback_short | 185 | **+0.148** | 1.44 | 54% | 62.2% [55–69] | ✗ below bar |
 | shadow | rsi_bounce_long | 117 | **-0.202** | 0.52 | 22% | 45.3% [37–54] | ✗ below bar |
-| shadow | failed_breakout_short | 114 | **+0.282** | 2.06 | 70% | 71.1% [62–79] | ✅ PROMOTABLE — review for EXECUTE |
+| shadow | failed_breakout_short | 115 | **+0.284** | 2.07 | 70% | 71.3% [62–79] | ✅ PROMOTABLE — review for EXECUTE |
 | shadow | range_reversion_long | 10 | **-0.453** | 0.41 | 43% | 40.0% [17–69] | building (10/30) |
 | watch | range_reversion_short | 9 | **+0.022** | 1.06 | 75% | 66.7% [35–88] | building (9/30) |
 
@@ -75,7 +75,7 @@ _Forward-sample velocity: 9 surfaced v2 trades in 60 days (1.1/week) → ~20 mor
 ⚠️ CONCENTRATION: mechanical book is one-directional (short-only), 52/54 from a single signal — lead is not yet a broad edge. Do NOT flip PRIMARY_SOURCE until both directions and >1 signal have live data.
 
 ## Net-of-cost reality check
-- Whole book: gross -0.022R → **net -0.072R** (PF 0.84, n=1108)
+- Whole book: gross -0.022R → **net -0.072R** (PF 0.84, n=1109)
 - Mechanical: gross +0.011R → **net -0.048R** (n=54)
 - Signal-backed: gross -0.025R → **net -0.082R** (n=81) — the only cut that should be near a real net edge
 - **VERDICT: NOT DECIDABLE YET (9/30 trades)** — v2-era surfaced book (mechanical + watch; shadow excluded): n=9 trades = 8 independent bets, profitable 66.7% [35–88], net +0.022R, 95% CI of net per bet [-0.54, +0.85]R. Below 30 trades the sign of any lane is noise — including the all-era rows above.
