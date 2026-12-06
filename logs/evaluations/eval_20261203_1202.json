@@ -1,0 +1,47 @@
+{
+  "run_tag": "20261203_1202",
+  "run_timestamp_utc": "2026-12-03T12:02:03.648170+00:00",
+  "model": "claude-sonnet-4-6",
+  "regime": "risk_on",
+  "evaluated_at_utc": "2026-12-06T00:03:26.982132+00:00",
+  "results": [
+    {
+      "status": "gap_skipped",
+      "reason": "first open 501.95 already beyond stop 506.44414286",
+      "symbol": "BNBUSDT",
+      "direction": "long",
+      "timeframe": "intraday",
+      "setup_type": "range_mean_reversion",
+      "confidence": "medium",
+      "predicted_rr": 0.75,
+      "tf_confluence": 1,
+      "rank": 1,
+      "rules_applied": [
+        "validated_signal",
+        "range_reversion"
+      ],
+      "regime": "risk_on",
+      "interest_score": 3.0,
+      "source": "shadow",
+      "backtested_signal": "range_reversion_long",
+      "signal_name": "range_reversion_long",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796299200000,
+        "score": 2,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": true
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
