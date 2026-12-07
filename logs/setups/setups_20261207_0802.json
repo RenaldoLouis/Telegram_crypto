@@ -1,0 +1,439 @@
+{
+  "run_timestamp_utc": "2026-12-07T08:02:04.875188+00:00",
+  "run_tag": "20261207_0802",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "risk_on",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 6,
+    "daily_picks": 1
+  },
+  "setups": [
+    {
+      "symbol": "BNBUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 461.9783571,
+      "entry_high": 466.6416429,
+      "stop_loss": 487.626429,
+      "target_1": 446.82267825,
+      "target_2": 417.677142,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 66.0, ADX 45.2, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 4.0,
+      "rank": 1,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 45.17,
+          "rsi": 65.95,
+          "macd": -17.174937,
+          "macd_hist": 6.186565,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.02,
+          "range_pct": 27.66
+        },
+        "tf_1h": {
+          "adx": 24.37,
+          "rsi": 55.55,
+          "macd": 4.774305,
+          "macd_hist": -0.18502,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.39,
+          "range_pct": 5.31
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 3,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      },
+      "daily_pick": true,
+      "daily_pick_seq": 3
+    },
+    {
+      "symbol": "BTCUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 47758.3453571,
+      "entry_high": 48360.8546429,
+      "stop_loss": 51072.146429,
+      "target_1": 45800.19017825,
+      "target_2": 42034.507142,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 60.5, ADX 47.7, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 10.0,
+      "rank": 2,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 47.67,
+          "rsi": 60.49,
+          "macd": -2125.2986,
+          "macd_hist": 811.576399,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.27,
+          "range_pct": 26.86
+        },
+        "tf_1h": {
+          "adx": 25.87,
+          "rsi": 63.59,
+          "macd": 730.654723,
+          "macd_hist": 120.913026,
+          "trend": "bullish",
+          "ema20_dist_atr": 2.05,
+          "range_pct": 7.56
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 3,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 0.04976955,
+      "entry_high": 0.05037045,
+      "stop_loss": 0.0530745,
+      "target_1": 0.04781663,
+      "target_2": 0.044061,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 59.8, ADX 43.2, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 6.0,
+      "rank": 3,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 43.15,
+          "rsi": 59.77,
+          "macd": -0.001661,
+          "macd_hist": 0.000722,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.36,
+          "range_pct": 32.12
+        },
+        "tf_1h": {
+          "adx": 36.4,
+          "rsi": 60.87,
+          "macd": 0.000789,
+          "macd_hist": 1.6e-05,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.8,
+          "range_pct": 7.47
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 3,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "ETHUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 1485.2885,
+      "entry_high": 1502.7515,
+      "stop_loss": 1581.335,
+      "target_1": 1428.53375,
+      "target_2": 1319.39,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 59.3, ADX 38.4, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 9.0,
+      "rank": 4,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 38.38,
+          "rsi": 59.26,
+          "macd": -36.672302,
+          "macd_hist": 18.118408,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.63,
+          "range_pct": 25.84
+        },
+        "tf_1h": {
+          "adx": 31.49,
+          "rsi": 73.36,
+          "macd": 21.982394,
+          "macd_hist": 3.71944,
+          "trend": "bullish",
+          "ema20_dist_atr": 2.38,
+          "range_pct": 6.57
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 3,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "SOLUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 61.4918929,
+      "entry_high": 62.1881071,
+      "stop_loss": 65.321071,
+      "target_1": 59.22919675,
+      "target_2": 54.877858,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 63.2, ADX 42.1, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 6.0,
+      "rank": 6,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 42.13,
+          "rsi": 63.18,
+          "macd": -1.689037,
+          "macd_hist": 0.797013,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.14,
+          "range_pct": 29.37
+        },
+        "tf_1h": {
+          "adx": 28.54,
+          "rsi": 48.96,
+          "macd": 0.572644,
+          "macd_hist": -0.085129,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.9,
+          "range_pct": 5.03
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 5,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": true,
+          "trendline": true,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "XMRUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 307.2788571,
+      "entry_high": 312.5211429,
+      "stop_loss": 336.111429,
+      "target_1": 290.24142825,
+      "target_2": 257.477142,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 61.5, ADX 38.6, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 0.0,
+      "rank": 7,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 38.61,
+          "rsi": 61.53,
+          "macd": -16.096147,
+          "macd_hist": 8.450437,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.52,
+          "range_pct": 40.49
+        },
+        "tf_1h": {
+          "adx": 38.9,
+          "rsi": 67.65,
+          "macd": 7.408045,
+          "macd_hist": 0.129283,
+          "trend": "bullish",
+          "ema20_dist_atr": 2.06,
+          "range_pct": 8.13
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1796630400000,
+        "score": 5,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": true,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": true,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
