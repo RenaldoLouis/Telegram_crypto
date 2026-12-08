@@ -1,6 +1,6 @@
 # Head-to-Head: Mechanical vs Claude
 
-Total evaluated trades: 1123
+Total evaluated trades: 1126
 Cost model: 0.170% round-trip (fee 0.055% + slippage 0.030% ×2) + funding; net = gross − cost.
 Every expectancy / PF below is the MANAGED trade (50% at T1, BE/+0.3R trail, rest to T2/expiry) — the same definition as unified_backtest (pinned 2026-10-08). win% is the legacy full-position win.
 
@@ -12,7 +12,7 @@ Quality yardstick (2026-10-21, replaced the ≥70% hit-rate bar): **net exp > 0 
 |---|---|---|---|---|---|---|
 | claude | 299 | 32.1% | **39.8% [34–45]** | -0.123 | **-0.195** | 0.67 |
 | mechanical | 54 | 55.6% | **61.1% [48–73]** | +0.011 | **-0.048** | 0.88 |
-| shadow | 634 | 47.5% | **56.0% [52–60]** | +0.034 | **-0.007** | 0.98 |
+| shadow | 637 | 47.4% | **55.9% [52–60]** | +0.032 | **-0.008** | 0.98 |
 | watch | 136 | 34.6% | **50.7% [42–59]** | -0.085 | **-0.124** | 0.72 |
 
 ## WATCH lane — promotion watch (paper-tracked, NOT in the edge book; v2 era only)
@@ -22,10 +22,10 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 | watch signal | n | win% | **profitable%** | gross exp (R) | **net exp (R)** | net PF | weeks+ | status |
 |---|---|---|---|---|---|---|---|---|
 | failed_breakout_short | 117 | 65.0% | **71.8% [63–79]** | +0.320 | **+0.303** | 2.17 | 70% | ✅ PROMOTABLE — review for EXECUTE |
-| trend_pullback_short | 186 | 51.6% | **62.4% [55–69]** | +0.189 | **+0.157** | 1.47 | 64% | ✅ PROMOTABLE — review for EXECUTE |
+| trend_pullback_short | 187 | 51.9% | **62.6% [55–69]** | +0.190 | **+0.158** | 1.47 | 64% | ✅ PROMOTABLE — review for EXECUTE |
 | range_reversion_short | 9 | 33.3% | **66.7% [35–88]** | +0.044 | **+0.022** | 1.06 | 75% | building (9/30) |
-| liquidity_sweep_long | 203 | 37.9% | **48.3% [42–55]** | -0.132 | **-0.197** | 0.64 | 27% | ✗ below bar |
-| rsi_bounce_long | 118 | 40.7% | **44.9% [36–54]** | -0.184 | **-0.209** | 0.51 | 22% | ✗ below bar |
+| liquidity_sweep_long | 204 | 37.7% | **48.0% [41–55]** | -0.136 | **-0.201** | 0.64 | 27% | ✗ below bar |
+| rsi_bounce_long | 119 | 40.3% | **44.5% [36–54]** | -0.182 | **-0.207** | 0.51 | 22% | ✗ below bar |
 | range_reversion_long | 10 | 40.0% | **40.0% [17–69]** | -0.284 | **-0.453** | 0.41 | 43% | building (10/30) |
 
 ## By signal backing (gross → net of cost)
@@ -52,20 +52,20 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 
 ## Eval engine v2 era (post-fix book — the one the quality yardstick is judged on)
 
-n=643 v2-scored trades. Pre-fix records are not comparable.
+n=646 v2-scored trades. Pre-fix records are not comparable.
 
 | source | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|
-| shadow | 634 | **-0.007** | 0.98 | 54% | 56.0% [52–60] | ✗ below bar |
+| shadow | 637 | **-0.008** | 0.98 | 54% | 55.9% [52–60] | ✗ below bar |
 | watch | 9 | **+0.022** | 1.06 | 75% | 66.7% [35–88] | building (9/30) |
 
-_Forward-sample velocity: 9 surfaced v2 trades in 63 days (1.0/week) → ~21 more weeks to n=30 at this rate._
+_Forward-sample velocity: 9 surfaced v2 trades in 64 days (1.0/week) → ~21 more weeks to n=30 at this rate._
 
 | source | signal | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|---|
-| shadow | liquidity_sweep_long | 203 | **-0.197** | 0.64 | 27% | 48.3% [42–55] | ✗ below bar |
-| shadow | trend_pullback_short | 186 | **+0.157** | 1.47 | 64% | 62.4% [55–69] | ✅ PROMOTABLE — review for EXECUTE |
-| shadow | rsi_bounce_long | 118 | **-0.209** | 0.51 | 22% | 44.9% [36–54] | ✗ below bar |
+| shadow | liquidity_sweep_long | 204 | **-0.201** | 0.64 | 27% | 48.0% [41–55] | ✗ below bar |
+| shadow | trend_pullback_short | 187 | **+0.158** | 1.47 | 64% | 62.6% [55–69] | ✅ PROMOTABLE — review for EXECUTE |
+| shadow | rsi_bounce_long | 119 | **-0.207** | 0.51 | 22% | 44.5% [36–54] | ✗ below bar |
 | shadow | failed_breakout_short | 117 | **+0.303** | 2.17 | 70% | 71.8% [63–79] | ✅ PROMOTABLE — review for EXECUTE |
 | shadow | range_reversion_long | 10 | **-0.453** | 0.41 | 43% | 40.0% [17–69] | building (10/30) |
 | watch | range_reversion_short | 9 | **+0.022** | 1.06 | 75% | 66.7% [35–88] | building (9/30) |
@@ -75,7 +75,7 @@ _Forward-sample velocity: 9 surfaced v2 trades in 63 days (1.0/week) → ~21 mor
 ⚠️ CONCENTRATION: mechanical book is one-directional (short-only), 52/54 from a single signal — lead is not yet a broad edge. Do NOT flip PRIMARY_SOURCE until both directions and >1 signal have live data.
 
 ## Net-of-cost reality check
-- Whole book: gross -0.024R → **net -0.073R** (PF 0.84, n=1123)
+- Whole book: gross -0.024R → **net -0.074R** (PF 0.84, n=1126)
 - Mechanical: gross +0.011R → **net -0.048R** (n=54)
 - Signal-backed: gross -0.025R → **net -0.082R** (n=81) — the only cut that should be near a real net edge
 - **VERDICT: NOT DECIDABLE YET (9/30 trades)** — v2-era surfaced book (mechanical + watch; shadow excluded): n=9 trades = 8 independent bets, profitable 66.7% [35–88], net +0.022R, 95% CI of net per bet [-0.54, +0.85]R. Below 30 trades the sign of any lane is noise — including the all-era rows above.

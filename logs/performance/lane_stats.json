@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:03:21.579591+00:00",
+  "generated_at": "2026-12-08T00:04:31.150109+00:00",
   "era": "v2 (closed-bar signals, trade_sim, managed trade net of cost)",
   "lanes": [
     "mechanical",
@@ -26,9 +26,9 @@
     },
     "liquidity_sweep_long": {
       "all": {
-        "n": 203,
-        "prof_pct": 48.3,
-        "net": -0.197
+        "n": 204,
+        "prof_pct": 48.0,
+        "net": -0.201
       },
       "last30": {
         "n": 30,
@@ -36,9 +36,9 @@
         "net": 0.065
       },
       "d30": {
-        "n": 63,
-        "prof_pct": 46.0,
-        "net": -0.186
+        "n": 62,
+        "prof_pct": 43.5,
+        "net": -0.251
       }
     },
     "range_reversion_long": {
@@ -77,49 +77,49 @@
     },
     "rsi_bounce_long": {
       "all": {
-        "n": 118,
-        "prof_pct": 44.9,
-        "net": -0.209
+        "n": 119,
+        "prof_pct": 44.5,
+        "net": -0.207
       },
       "last30": {
         "n": 30,
         "prof_pct": 43.3,
-        "net": -0.204
+        "net": -0.17
       },
       "d30": {
-        "n": 49,
-        "prof_pct": 34.7,
-        "net": -0.377
+        "n": 47,
+        "prof_pct": 34.0,
+        "net": -0.38
       }
     },
     "trend_pullback_short": {
       "all": {
-        "n": 186,
-        "prof_pct": 62.4,
-        "net": 0.157
+        "n": 187,
+        "prof_pct": 62.6,
+        "net": 0.158
       },
       "last30": {
         "n": 30,
         "prof_pct": 46.7,
-        "net": -0.214
+        "net": -0.211
       },
       "d30": {
-        "n": 63,
-        "prof_pct": 66.7,
-        "net": 0.277
+        "n": 62,
+        "prof_pct": 66.1,
+        "net": 0.248
       }
     }
   },
   "by_direction": {
     "short": {
-      "n": 312,
-      "prof_pct": 66.0,
+      "n": 313,
+      "prof_pct": 66.1,
       "net": 0.208
     },
     "long": {
-      "n": 331,
-      "prof_pct": 46.8,
-      "net": -0.209
+      "n": 333,
+      "prof_pct": 46.5,
+      "net": -0.211
     }
   }
 }
