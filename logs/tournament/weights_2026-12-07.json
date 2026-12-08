@@ -1,0 +1,136 @@
+{
+ "day": "2026-12-07",
+ "decided_at_utc": "2026-12-08T00:00:00+00:00",
+ "computed_at_utc": "2026-12-08T00:12:39.673436+00:00",
+ "late_hours": 0.21,
+ "version": "tournament_v1",
+ "rules_hash": "ce6337a4bd97ea7c",
+ "lanes": {
+  "mom28": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 6.938893903907228e-18,
+   "weights": {
+    "AKEUSDT": -0.0214666667,
+    "ARIAUSDT": 0.0214666667,
+    "BLESSUSDT": 0.0214666667,
+    "BTWUSDT": 0.0214666667,
+    "EVAAUSDT": -0.0214666667,
+    "JCTUSDT": -0.0214666667,
+    "PIEVERSEUSDT": 0.0214666667,
+    "STRKUSDT": 0.0214666667,
+    "VVVUSDT": 0.0214666667,
+    "WLFIUSDT": -0.0214666667,
+    "XPLUSDT": -0.0214666667,
+    "ZROUSDT": -0.0214666667
+   }
+  },
+  "listing_short": {
+   "n_positions": 4,
+   "gross": 0.10161000000000002,
+   "net_exposure": 6.938893903907228e-18,
+   "weights": {
+    "AXISUSDT": -0.016935,
+    "BTCUSDT": 0.050805,
+    "DNAUSDT": -0.016935,
+    "IDOLUSDT": -0.016935
+   }
+  },
+  "btc_trend": {
+   "n_positions": 0,
+   "gross": 0.0,
+   "net_exposure": 0.0,
+   "weights": {}
+  },
+  "carry7": {
+   "n_positions": 26,
+   "gross": 0.49275,
+   "net_exposure": -6.938893903907228e-18,
+   "weights": {
+    "1000PEPEUSDT": 0.0189519231,
+    "AKEUSDT": -0.0189519231,
+    "ARIAUSDT": -0.0189519231,
+    "BTWUSDT": -0.0189519231,
+    "CASHCATUSDT": 0.0189519231,
+    "CRVUSDT": -0.0189519231,
+    "EVAAUSDT": 0.0189519231,
+    "GRAMUSDT": 0.0189519231,
+    "ICNTUSDT": -0.0189519231,
+    "JCTUSDT": -0.0189519231,
+    "MMTUSDT": 0.0189519231,
+    "MNTUSDT": 0.0189519231,
+    "PIEVERSEUSDT": -0.0189519231,
+    "PONSUSDT": -0.0189519231,
+    "STRKUSDT": 0.0189519231,
+    "TRUMPUSDT": 0.0189519231,
+    "TRXUSDT": 0.0189519231,
+    "USELESSUSDT": -0.0189519231,
+    "VVVUSDT": -0.0189519231,
+    "WLDUSDT": 0.0189519231,
+    "WLFIUSDT": 0.0189519231,
+    "XLMUSDT": 0.0189519231,
+    "XMRUSDT": -0.0189519231,
+    "XPLUSDT": 0.0189519231,
+    "ZECUSDT": -0.0189519231,
+    "ZROUSDT": -0.0189519231
+   }
+  },
+  "random_1": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "AAVEUSDT": -0.0214666667,
+    "FILUSDT": 0.0214666667,
+    "GRAMUSDT": 0.0214666667,
+    "ICNTUSDT": 0.0214666667,
+    "JUPUSDT": -0.0214666667,
+    "MMTUSDT": 0.0214666667,
+    "ONDOUSDT": -0.0214666667,
+    "STRKUSDT": -0.0214666667,
+    "VVVUSDT": -0.0214666667,
+    "WLDUSDT": -0.0214666667,
+    "XMRUSDT": 0.0214666667,
+    "XPLUSDT": 0.0214666667
+   }
+  },
+  "random_2": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 6.938893903907228e-18,
+   "weights": {
+    "AAVEUSDT": -0.0214666667,
+    "AVAXUSDT": 0.0214666667,
+    "BCHUSDT": 0.0214666667,
+    "INITUSDT": -0.0214666667,
+    "INJUSDT": 0.0214666667,
+    "SOLUSDT": 0.0214666667,
+    "STRKUSDT": 0.0214666667,
+    "TAOUSDT": -0.0214666667,
+    "TRUMPUSDT": 0.0214666667,
+    "WLFIUSDT": -0.0214666667,
+    "XLMUSDT": -0.0214666667,
+    "XPLUSDT": -0.0214666667
+   }
+  },
+  "random_3": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "ARBUSDT": 0.0214666667,
+    "BLESSUSDT": 0.0214666667,
+    "BTCUSDT": 0.0214666667,
+    "CRVUSDT": 0.0214666667,
+    "ETHUSDT": -0.0214666667,
+    "HBARUSDT": -0.0214666667,
+    "INITUSDT": -0.0214666667,
+    "LITUSDT": -0.0214666667,
+    "PIEVERSEUSDT": 0.0214666667,
+    "SOLUSDT": -0.0214666667,
+    "STRKUSDT": -0.0214666667,
+    "XLMUSDT": 0.0214666667
+   }
+  }
+ }
+}
