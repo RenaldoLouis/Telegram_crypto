@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:03:37.222245+00:00",
+  "generated_at": "2026-12-11T00:03:30.824703+00:00",
   "era": "v2 (closed-bar signals, trade_sim, managed trade net of cost)",
   "lanes": [
     "mechanical",
@@ -9,36 +9,36 @@
   "by_signal": {
     "failed_breakout_short": {
       "all": {
-        "n": 118,
-        "prof_pct": 72.0,
-        "net": 0.306
+        "n": 119,
+        "prof_pct": 72.3,
+        "net": 0.308
       },
       "last30": {
         "n": 30,
-        "prof_pct": 80.0,
-        "net": 0.45
+        "prof_pct": 83.3,
+        "net": 0.502
       },
       "d30": {
         "n": 26,
-        "prof_pct": 88.5,
-        "net": 0.611
+        "prof_pct": 92.3,
+        "net": 0.672
       }
     },
     "liquidity_sweep_long": {
       "all": {
-        "n": 204,
-        "prof_pct": 48.0,
-        "net": -0.201
+        "n": 208,
+        "prof_pct": 48.6,
+        "net": -0.185
       },
       "last30": {
         "n": 30,
-        "prof_pct": 56.7,
-        "net": 0.065
+        "prof_pct": 53.3,
+        "net": -0.088
       },
       "d30": {
-        "n": 58,
-        "prof_pct": 43.1,
-        "net": -0.242
+        "n": 62,
+        "prof_pct": 45.2,
+        "net": -0.186
       }
     },
     "range_reversion_long": {
@@ -112,14 +112,14 @@
   },
   "by_direction": {
     "short": {
-      "n": 322,
-      "prof_pct": 66.1,
-      "net": 0.211
+      "n": 323,
+      "prof_pct": 66.3,
+      "net": 0.212
     },
     "long": {
-      "n": 334,
-      "prof_pct": 46.7,
-      "net": -0.209
+      "n": 338,
+      "prof_pct": 47.0,
+      "net": -0.199
     }
   }
 }
