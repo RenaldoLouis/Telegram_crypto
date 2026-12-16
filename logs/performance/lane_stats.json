@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:03:27.396388+00:00",
+  "generated_at": "2026-12-16T00:03:37.900292+00:00",
   "era": "v2 (closed-bar signals, trade_sim, managed trade net of cost)",
   "lanes": [
     "mechanical",
@@ -26,19 +26,19 @@
     },
     "liquidity_sweep_long": {
       "all": {
-        "n": 214,
-        "prof_pct": 48.1,
-        "net": -0.192
+        "n": 217,
+        "prof_pct": 48.4,
+        "net": -0.193
       },
       "last30": {
         "n": 30,
         "prof_pct": 46.7,
-        "net": -0.295
+        "net": -0.309
       },
       "d30": {
-        "n": 55,
-        "prof_pct": 50.9,
-        "net": -0.061
+        "n": 58,
+        "prof_pct": 51.7,
+        "net": -0.07
       }
     },
     "range_reversion_long": {
@@ -77,49 +77,49 @@
     },
     "rsi_bounce_long": {
       "all": {
-        "n": 122,
-        "prof_pct": 45.9,
-        "net": -0.188
+        "n": 123,
+        "prof_pct": 45.5,
+        "net": -0.195
       },
       "last30": {
         "n": 30,
-        "prof_pct": 50.0,
-        "net": -0.048
+        "prof_pct": 46.7,
+        "net": -0.083
       },
       "d30": {
-        "n": 31,
-        "prof_pct": 51.6,
-        "net": -0.046
+        "n": 24,
+        "prof_pct": 54.2,
+        "net": -0.044
       }
     },
     "trend_pullback_short": {
       "all": {
-        "n": 204,
-        "prof_pct": 62.7,
-        "net": 0.168
+        "n": 207,
+        "prof_pct": 63.3,
+        "net": 0.18
       },
       "last30": {
         "n": 30,
         "prof_pct": 70.0,
-        "net": 0.251
+        "net": 0.322
       },
       "d30": {
-        "n": 65,
-        "prof_pct": 58.5,
-        "net": 0.061
+        "n": 67,
+        "prof_pct": 59.7,
+        "net": 0.096
       }
     }
   },
   "by_direction": {
     "short": {
-      "n": 337,
-      "prof_pct": 66.2,
-      "net": 0.211
+      "n": 340,
+      "prof_pct": 66.5,
+      "net": 0.218
     },
     "long": {
-      "n": 347,
+      "n": 351,
       "prof_pct": 47.0,
-      "net": -0.201
+      "net": -0.203
     }
   }
 }
