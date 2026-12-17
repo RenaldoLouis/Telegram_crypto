@@ -1,4 +1,4 @@
-# Paper tournament — tournament_v1 (2026-12-16 18:09 UTC)
+# Paper tournament — tournament_v1 (2026-12-17 00:23 UTC)
 
 Pre-registration: `logs/backtest_reports/prereg_tournament_20261026.md` · rules_hash `ce6337a4bd97ea7c` · paper only, no orders.
 
