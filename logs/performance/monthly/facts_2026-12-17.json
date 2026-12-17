@@ -1,0 +1,1175 @@
+{
+  "generated_at": "2026-12-17T00:17:11.552190+00:00",
+  "tag": "2026-12-17",
+  "review_cadence_days": 30,
+  "goal": "a proven, owned, fully mechanical Bybit USDT-perp edge that eventually trades itself; success = the quality yardstick (user decision 2026-10-21; replaced the >= 70% hit-rate bar): over >= 30 forward trades, net R per trade > 0 (managed trade, net of cost), net profit factor >= 1.3 and >= 55% of weeks green; win rate is reported, not gated",
+  "rules_in_force": {
+    "surface_bar": "a rule is shown only with TEST hit rate >= 60% on >= 30 out-of-sample trades; everything else is the shadow lane (scored, never shown, never counted)",
+    "entry_model": "limit_open",
+    "frozen_forward_test_1": {
+      "n_decide": 30,
+      "n_extend": 50,
+      "promote_pct": 70.0,
+      "extend_floor_pct": 60.0,
+      "kill_after_n": 20,
+      "kill_below_pct": 60.0,
+      "expiry": "2026-12-31"
+    },
+    "band": {
+      "window": 30,
+      "min_pf": 1.3,
+      "min_weeks_pct": 55.0
+    },
+    "validation_path": "unified_backtest.py only (chrono train/test, costs, same trade_sim as the evaluator); a rule that lives only in a backtest or only live is a bug",
+    "frozen_while_clock_runs": "signal_rules.py detection of the frozen rule, its volume gate, ENTRY_MODEL, trade_sim management",
+    "ai_reviewer": "report-only; read-only sandbox; may not change any rule; proposals go to the shadow lane / a new unified_backtest run with their own forward clock"
+  },
+  "forward_test_1": {
+    "rule": "range_reversion_short 4h + vol_spike>=1.5 (frozen)",
+    "n": 10,
+    "wins": 6,
+    "prof_pct": 60.0,
+    "prof_ci": [
+      31.3,
+      83.2
+    ],
+    "net": -0.083,
+    "net_ci": [
+      -0.717,
+      0.551
+    ],
+    "independent_bets": 9,
+    "bar": {
+      "n_decide": 30,
+      "n_extend": 50,
+      "promote_pct": 70.0,
+      "extend_floor_pct": 60.0,
+      "kill_after_n": 20,
+      "kill_below_pct": 60.0,
+      "expiry": "2026-12-31"
+    },
+    "trades": [
+      {
+        "date": "2026-10-05",
+        "symbol": "ADAUSDT",
+        "profitable": true,
+        "net": 0.199
+      },
+      {
+        "date": "2026-10-05",
+        "symbol": "ENAUSDT",
+        "profitable": true,
+        "net": 1.131
+      },
+      {
+        "date": "2026-10-10",
+        "symbol": "CHIPUSDT",
+        "profitable": false,
+        "net": -1.016
+      },
+      {
+        "date": "2026-10-20",
+        "symbol": "1000PEPEUSDT",
+        "profitable": true,
+        "net": 0.208
+      },
+      {
+        "date": "2026-10-28",
+        "symbol": "XPLUSDT",
+        "profitable": true,
+        "net": 0.654
+      },
+      {
+        "date": "2026-10-29",
+        "symbol": "PENGUUSDT",
+        "profitable": true,
+        "net": 1.068
+      },
+      {
+        "date": "2026-12-01",
+        "symbol": "ZECUSDT",
+        "profitable": false,
+        "net": -1.028
+      },
+      {
+        "date": "2026-12-01",
+        "symbol": "HYPEUSDT",
+        "profitable": false,
+        "net": -1.04
+      },
+      {
+        "date": "2026-12-01",
+        "symbol": "NEARUSDT",
+        "profitable": true,
+        "net": 0.019
+      },
+      {
+        "date": "2026-12-11",
+        "symbol": "BTWUSDT",
+        "profitable": false,
+        "net": -1.027
+      }
+    ],
+    "days_to_expiry": 14,
+    "first_trade_utc": "2026-10-05T08:05:09.538916+00:00",
+    "days_running": 72,
+    "pace_per_week": 0.97,
+    "projected_n_at_expiry": 11.9,
+    "decision": "BUILDING (10/30) \u2014 no decision yet; the rule stays frozen"
+  },
+  "band": {
+    "n": 10,
+    "wins": 6,
+    "prof_pct": 60.0,
+    "prof_ci": [
+      31.3,
+      83.2
+    ],
+    "net": -0.083,
+    "net_ci": [
+      -0.717,
+      0.551
+    ],
+    "pf": 0.8,
+    "green_weeks_pct": 60.0,
+    "window": 30,
+    "status": "BUILDING",
+    "previous_status": "BUILDING",
+    "rule": {
+      "GREEN": "net > 0, PF >= 1.3, >= 55% of weeks green \u2014 the quality bar (real-money candidate; the user decides)",
+      "OK": "net > 0 but PF or green weeks below the bar \u2014 nothing to do",
+      "YELLOW": "net <= 0 once \u2014 explain it; change nothing",
+      "RED": "net <= 0 on two consecutive reviews, or net < 0 at 95% confidence \u2014 act: retire, promote a shadow rule that passed, or test a recorded recommendation; never re-tune on the losing month",
+      "BUILDING": "fewer than 30 surfaced trades scored in the v2 era"
+    }
+  },
+  "paper_test_2": {
+    "rules_hash": "3d7e0eb5d26a0b61",
+    "bar": {
+      "n_decide": 26,
+      "n_extend": 52,
+      "sharpe_pass": 1.0,
+      "mdd_pass": 0.2,
+      "pct_pos_pass": 0.55,
+      "sharpe_fail": 0.5,
+      "mdd_kill": 0.25
+    },
+    "books": {
+      "k56": {
+        "n_weeks": 10,
+        "cum_net_pct": 29.89,
+        "sharpe": 3.3,
+        "max_dd_pct": 10.8,
+        "pct_weeks_positive": 80.0,
+        "verdict": "BUILDING (10/26)",
+        "weeks": [
+          {
+            "week": "2026-10-05",
+            "net_pct": 3.17
+          },
+          {
+            "week": "2026-10-12",
+            "net_pct": 0.4
+          },
+          {
+            "week": "2026-10-19",
+            "net_pct": -2.31
+          },
+          {
+            "week": "2026-10-26",
+            "net_pct": -8.66
+          },
+          {
+            "week": "2026-11-02",
+            "net_pct": 7.38
+          },
+          {
+            "week": "2026-11-09",
+            "net_pct": 2.61
+          },
+          {
+            "week": "2026-11-16",
+            "net_pct": 1.96
+          },
+          {
+            "week": "2026-11-23",
+            "net_pct": 14.35
+          },
+          {
+            "week": "2026-11-30",
+            "net_pct": 1.83
+          },
+          {
+            "week": "2026-12-07",
+            "net_pct": 7.44
+          }
+        ]
+      },
+      "k91": {
+        "n_weeks": 10,
+        "cum_net_pct": 16.82,
+        "sharpe": 2.22,
+        "max_dd_pct": 9.1,
+        "pct_weeks_positive": 90.0,
+        "verdict": "BUILDING (10/26)",
+        "weeks": [
+          {
+            "week": "2026-10-05",
+            "net_pct": 0.72
+          },
+          {
+            "week": "2026-10-12",
+            "net_pct": 3.6
+          },
+          {
+            "week": "2026-10-19",
+            "net_pct": 2.4
+          },
+          {
+            "week": "2026-10-26",
+            "net_pct": -9.13
+          },
+          {
+            "week": "2026-11-02",
+            "net_pct": 1.0
+          },
+          {
+            "week": "2026-11-09",
+            "net_pct": 1.35
+          },
+          {
+            "week": "2026-11-16",
+            "net_pct": 1.16
+          },
+          {
+            "week": "2026-11-23",
+            "net_pct": 13.91
+          },
+          {
+            "week": "2026-11-30",
+            "net_pct": 1.97
+          },
+          {
+            "week": "2026-12-07",
+            "net_pct": 0.02
+          }
+        ]
+      }
+    }
+  },
+  "shadow_lane": {
+    "by_signal": {
+      "liquidity_sweep_long": {
+        "lanes": [
+          "shadow"
+        ],
+        "all": {
+          "n": 218,
+          "wins": 106,
+          "prof_pct": 48.6,
+          "prof_ci": [
+            42.1,
+            55.2
+          ],
+          "net": -0.189,
+          "net_ci": [
+            -0.323,
+            -0.056
+          ]
+        },
+        "last_30d": {
+          "n": 59,
+          "wins": 31,
+          "prof_pct": 52.5,
+          "prof_ci": [
+            40.0,
+            64.7
+          ],
+          "net": -0.06,
+          "net_ci": [
+            -0.351,
+            0.231
+          ]
+        },
+        "by_direction": {
+          "long": {
+            "n": 218,
+            "wins": 106,
+            "prof_pct": 48.6,
+            "prof_ci": [
+              42.1,
+              55.2
+            ],
+            "net": -0.189,
+            "net_ci": [
+              -0.323,
+              -0.056
+            ]
+          }
+        },
+        "by_month": {
+          "2026-09": {
+            "n": 3,
+            "wins": 2,
+            "prof_pct": 66.7,
+            "prof_ci": [
+              20.8,
+              93.9
+            ],
+            "net": 0.033,
+            "net_ci": [
+              -2.188,
+              2.254
+            ]
+          },
+          "2026-10": {
+            "n": 100,
+            "wins": 43,
+            "prof_pct": 43.0,
+            "prof_ci": [
+              33.7,
+              52.8
+            ],
+            "net": -0.317,
+            "net_ci": [
+              -0.507,
+              -0.127
+            ]
+          },
+          "2026-11": {
+            "n": 82,
+            "wins": 44,
+            "prof_pct": 53.7,
+            "prof_ci": [
+              42.9,
+              64.0
+            ],
+            "net": -0.02,
+            "net_ci": [
+              -0.262,
+              0.221
+            ]
+          },
+          "2026-12": {
+            "n": 33,
+            "wins": 17,
+            "prof_pct": 51.5,
+            "prof_ci": [
+              35.2,
+              67.5
+            ],
+            "net": -0.242,
+            "net_ci": [
+              -0.538,
+              0.053
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "1h",
+          "backtest_test_hit_pct": 51.0,
+          "backtest_test_n": 341,
+          "meets_surface_bar": false
+        }
+      },
+      "trend_pullback_short": {
+        "lanes": [
+          "shadow"
+        ],
+        "all": {
+          "n": 207,
+          "wins": 131,
+          "prof_pct": 63.3,
+          "prof_ci": [
+            56.5,
+            69.6
+          ],
+          "net": 0.18,
+          "net_ci": [
+            0.057,
+            0.303
+          ]
+        },
+        "last_30d": {
+          "n": 64,
+          "wins": 38,
+          "prof_pct": 59.4,
+          "prof_ci": [
+            47.1,
+            70.5
+          ],
+          "net": 0.106,
+          "net_ci": [
+            -0.104,
+            0.316
+          ]
+        },
+        "by_direction": {
+          "short": {
+            "n": 207,
+            "wins": 131,
+            "prof_pct": 63.3,
+            "prof_ci": [
+              56.5,
+              69.6
+            ],
+            "net": 0.18,
+            "net_ci": [
+              0.057,
+              0.303
+            ]
+          }
+        },
+        "by_month": {
+          "2026-09": {
+            "n": 1,
+            "wins": 1,
+            "prof_pct": 100.0,
+            "prof_ci": [
+              20.7,
+              100.0
+            ],
+            "net": 0.288,
+            "net_ci": null
+          },
+          "2026-10": {
+            "n": 98,
+            "wins": 54,
+            "prof_pct": 55.1,
+            "prof_ci": [
+              45.2,
+              64.6
+            ],
+            "net": 0.004,
+            "net_ci": [
+              -0.181,
+              0.188
+            ]
+          },
+          "2026-11": {
+            "n": 84,
+            "wins": 60,
+            "prof_pct": 71.4,
+            "prof_ci": [
+              61.0,
+              80.0
+            ],
+            "net": 0.343,
+            "net_ci": [
+              0.156,
+              0.53
+            ]
+          },
+          "2026-12": {
+            "n": 24,
+            "wins": 16,
+            "prof_pct": 66.7,
+            "prof_ci": [
+              46.7,
+              82.0
+            ],
+            "net": 0.326,
+            "net_ci": [
+              -0.038,
+              0.691
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "4h",
+          "backtest_test_hit_pct": 52.6,
+          "backtest_test_n": 152,
+          "meets_surface_bar": false
+        }
+      },
+      "failed_breakout_short": {
+        "lanes": [
+          "shadow"
+        ],
+        "all": {
+          "n": 123,
+          "wins": 89,
+          "prof_pct": 72.4,
+          "prof_ci": [
+            63.9,
+            79.5
+          ],
+          "net": 0.306,
+          "net_ci": [
+            0.149,
+            0.462
+          ]
+        },
+        "last_30d": {
+          "n": 25,
+          "wins": 23,
+          "prof_pct": 92.0,
+          "prof_ci": [
+            75.0,
+            97.8
+          ],
+          "net": 0.628,
+          "net_ci": [
+            0.33,
+            0.926
+          ]
+        },
+        "by_direction": {
+          "short": {
+            "n": 123,
+            "wins": 89,
+            "prof_pct": 72.4,
+            "prof_ci": [
+              63.9,
+              79.5
+            ],
+            "net": 0.306,
+            "net_ci": [
+              0.149,
+              0.462
+            ]
+          }
+        },
+        "by_month": {
+          "2026-10": {
+            "n": 81,
+            "wins": 57,
+            "prof_pct": 70.4,
+            "prof_ci": [
+              59.7,
+              79.2
+            ],
+            "net": 0.275,
+            "net_ci": [
+              0.082,
+              0.468
+            ]
+          },
+          "2026-11": {
+            "n": 30,
+            "wins": 21,
+            "prof_pct": 70.0,
+            "prof_ci": [
+              52.1,
+              83.3
+            ],
+            "net": 0.304,
+            "net_ci": [
+              -0.042,
+              0.65
+            ]
+          },
+          "2026-12": {
+            "n": 12,
+            "wins": 11,
+            "prof_pct": 91.7,
+            "prof_ci": [
+              64.6,
+              98.5
+            ],
+            "net": 0.517,
+            "net_ci": [
+              0.02,
+              1.014
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "4h",
+          "backtest_test_hit_pct": 54.5,
+          "backtest_test_n": 112,
+          "meets_surface_bar": false
+        }
+      },
+      "rsi_bounce_long": {
+        "lanes": [
+          "shadow"
+        ],
+        "all": {
+          "n": 123,
+          "wins": 56,
+          "prof_pct": 45.5,
+          "prof_ci": [
+            37.0,
+            54.3
+          ],
+          "net": -0.195,
+          "net_ci": [
+            -0.322,
+            -0.068
+          ]
+        },
+        "last_30d": {
+          "n": 23,
+          "wins": 12,
+          "prof_pct": 52.2,
+          "prof_ci": [
+            33.0,
+            70.8
+          ],
+          "net": -0.068,
+          "net_ci": [
+            -0.397,
+            0.262
+          ]
+        },
+        "by_direction": {
+          "long": {
+            "n": 123,
+            "wins": 56,
+            "prof_pct": 45.5,
+            "prof_ci": [
+              37.0,
+              54.3
+            ],
+            "net": -0.195,
+            "net_ci": [
+              -0.322,
+              -0.068
+            ]
+          }
+        },
+        "by_month": {
+          "2026-10": {
+            "n": 65,
+            "wins": 32,
+            "prof_pct": 49.2,
+            "prof_ci": [
+              37.5,
+              61.1
+            ],
+            "net": -0.129,
+            "net_ci": [
+              -0.291,
+              0.032
+            ]
+          },
+          "2026-11": {
+            "n": 50,
+            "wins": 21,
+            "prof_pct": 42.0,
+            "prof_ci": [
+              29.4,
+              55.8
+            ],
+            "net": -0.272,
+            "net_ci": [
+              -0.491,
+              -0.053
+            ]
+          },
+          "2026-12": {
+            "n": 8,
+            "wins": 3,
+            "prof_pct": 37.5,
+            "prof_ci": [
+              13.7,
+              69.4
+            ],
+            "net": -0.25,
+            "net_ci": [
+              -0.941,
+              0.441
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "4h",
+          "backtest_test_hit_pct": 51.0,
+          "backtest_test_n": 96,
+          "meets_surface_bar": false
+        }
+      },
+      "range_reversion_long": {
+        "lanes": [
+          "shadow"
+        ],
+        "all": {
+          "n": 13,
+          "wins": 4,
+          "prof_pct": 30.8,
+          "prof_ci": [
+            12.7,
+            57.6
+          ],
+          "net": -0.591,
+          "net_ci": [
+            -1.208,
+            0.026
+          ]
+        },
+        "last_30d": {
+          "n": 4,
+          "wins": 1,
+          "prof_pct": 25.0,
+          "prof_ci": [
+            4.6,
+            69.9
+          ],
+          "net": -0.494,
+          "net_ci": [
+            -2.209,
+            1.22
+          ]
+        },
+        "by_direction": {
+          "long": {
+            "n": 13,
+            "wins": 4,
+            "prof_pct": 30.8,
+            "prof_ci": [
+              12.7,
+              57.6
+            ],
+            "net": -0.591,
+            "net_ci": [
+              -1.208,
+              0.026
+            ]
+          }
+        },
+        "by_month": {
+          "2026-10": {
+            "n": 7,
+            "wins": 1,
+            "prof_pct": 14.3,
+            "prof_ci": [
+              2.6,
+              51.3
+            ],
+            "net": -0.944,
+            "net_ci": [
+              -1.836,
+              -0.053
+            ]
+          },
+          "2026-11": {
+            "n": 3,
+            "wins": 3,
+            "prof_pct": 100.0,
+            "prof_ci": [
+              43.8,
+              100.0
+            ],
+            "net": 0.695,
+            "net_ci": [
+              -0.316,
+              1.707
+            ]
+          },
+          "2026-12": {
+            "n": 3,
+            "wins": 0,
+            "prof_pct": 0.0,
+            "prof_ci": [
+              0.0,
+              56.2
+            ],
+            "net": -1.054,
+            "net_ci": [
+              -1.077,
+              -1.031
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "4h",
+          "backtest_test_hit_pct": 73.0,
+          "backtest_test_n": 11,
+          "meets_surface_bar": false
+        }
+      },
+      "range_reversion_short": {
+        "lanes": [
+          "watch"
+        ],
+        "all": {
+          "n": 10,
+          "wins": 6,
+          "prof_pct": 60.0,
+          "prof_ci": [
+            31.3,
+            83.2
+          ],
+          "net": -0.083,
+          "net_ci": [
+            -0.717,
+            0.551
+          ]
+        },
+        "last_30d": {
+          "n": 4,
+          "wins": 1,
+          "prof_pct": 25.0,
+          "prof_ci": [
+            4.6,
+            69.9
+          ],
+          "net": -0.769,
+          "net_ci": [
+            -1.574,
+            0.036
+          ]
+        },
+        "by_direction": {
+          "short": {
+            "n": 10,
+            "wins": 6,
+            "prof_pct": 60.0,
+            "prof_ci": [
+              31.3,
+              83.2
+            ],
+            "net": -0.083,
+            "net_ci": [
+              -0.717,
+              0.551
+            ]
+          }
+        },
+        "by_month": {
+          "2026-10": {
+            "n": 6,
+            "wins": 5,
+            "prof_pct": 83.3,
+            "prof_ci": [
+              43.6,
+              97.0
+            ],
+            "net": 0.374,
+            "net_ci": [
+              -0.448,
+              1.196
+            ]
+          },
+          "2026-12": {
+            "n": 4,
+            "wins": 1,
+            "prof_pct": 25.0,
+            "prof_ci": [
+              4.6,
+              69.9
+            ],
+            "net": -0.769,
+            "net_ci": [
+              -1.574,
+              0.036
+            ]
+          }
+        },
+        "surface_bar": {
+          "tf": "4h",
+          "backtest_test_hit_pct": 66.0,
+          "backtest_test_n": 41,
+          "meets_surface_bar": true
+        }
+      }
+    },
+    "by_direction": {
+      "short": {
+        "n": 340,
+        "wins": 226,
+        "prof_pct": 66.5,
+        "prof_ci": [
+          61.3,
+          71.3
+        ],
+        "net": 0.218,
+        "net_ci": [
+          0.123,
+          0.313
+        ]
+      },
+      "long": {
+        "n": 354,
+        "wins": 166,
+        "prof_pct": 46.9,
+        "prof_ci": [
+          41.8,
+          52.1
+        ],
+        "net": -0.206,
+        "net_ci": [
+          -0.301,
+          -0.111
+        ]
+      }
+    },
+    "total": {
+      "n": 694,
+      "wins": 392,
+      "prof_pct": 56.5,
+      "prof_ci": [
+        52.8,
+        60.1
+      ],
+      "net": 0.002,
+      "net_ci": [
+        -0.067,
+        0.071
+      ]
+    },
+    "note": "all lanes (surfaced + shadow), v2 era, managed trade net of cost. ~6 rules x 2 directions x months = many cells: expect ~1 in 20 to look good by chance."
+  },
+  "daily_pick_study": {
+    "priority": [
+      "range_reversion_short",
+      "failed_breakout_short",
+      "trend_pullback_short",
+      "liquidity_sweep_long",
+      "rsi_bounce_long",
+      "range_reversion_long"
+    ],
+    "span_days": 84,
+    "policies": {
+      "best_rule_each_day": {
+        "n": 78,
+        "wins": 59,
+        "prof_pct": 75.6,
+        "prof_ci": [
+          65.1,
+          83.8
+        ],
+        "net": 0.295,
+        "net_ci": [
+          0.112,
+          0.478
+        ],
+        "days_with_pick": 78,
+        "days_with_pick_pct": 92.9
+      },
+      "shorts_only": {
+        "n": 67,
+        "wins": 53,
+        "prof_pct": 79.1,
+        "prof_ci": [
+          67.9,
+          87.1
+        ],
+        "net": 0.368,
+        "net_ci": [
+          0.178,
+          0.558
+        ],
+        "days_with_pick": 67,
+        "days_with_pick_pct": 79.8
+      },
+      "longs_only": {
+        "n": 71,
+        "wins": 36,
+        "prof_pct": 50.7,
+        "prof_ci": [
+          39.3,
+          62.0
+        ],
+        "net": -0.11,
+        "net_ci": [
+          -0.323,
+          0.103
+        ],
+        "days_with_pick": 71,
+        "days_with_pick_pct": 84.5
+      },
+      "only_failed_breakout_short": {
+        "n": 52,
+        "wins": 41,
+        "prof_pct": 78.8,
+        "prof_ci": [
+          66.0,
+          87.8
+        ],
+        "net": 0.39,
+        "net_ci": [
+          0.172,
+          0.609
+        ],
+        "days_with_pick": 52,
+        "days_with_pick_pct": 61.9
+      },
+      "only_liquidity_sweep_long": {
+        "n": 59,
+        "wins": 32,
+        "prof_pct": 54.2,
+        "prof_ci": [
+          41.7,
+          66.3
+        ],
+        "net": -0.1,
+        "net_ci": [
+          -0.35,
+          0.149
+        ],
+        "days_with_pick": 59,
+        "days_with_pick_pct": 70.2
+      },
+      "only_range_reversion_long": {
+        "n": 11,
+        "wins": 4,
+        "prof_pct": 36.4,
+        "prof_ci": [
+          15.2,
+          64.6
+        ],
+        "net": -0.5,
+        "net_ci": [
+          -1.232,
+          0.233
+        ],
+        "days_with_pick": 11,
+        "days_with_pick_pct": 13.1
+      },
+      "only_range_reversion_short": {
+        "n": 7,
+        "wins": 4,
+        "prof_pct": 57.1,
+        "prof_ci": [
+          25.0,
+          84.2
+        ],
+        "net": -0.135,
+        "net_ci": [
+          -0.946,
+          0.677
+        ],
+        "days_with_pick": 7,
+        "days_with_pick_pct": 8.3
+      },
+      "only_rsi_bounce_long": {
+        "n": 46,
+        "wins": 21,
+        "prof_pct": 45.7,
+        "prof_ci": [
+          32.2,
+          59.8
+        ],
+        "net": -0.16,
+        "net_ci": [
+          -0.371,
+          0.051
+        ],
+        "days_with_pick": 46,
+        "days_with_pick_pct": 54.8
+      },
+      "only_trend_pullback_short": {
+        "n": 57,
+        "wins": 33,
+        "prof_pct": 57.9,
+        "prof_ci": [
+          45.0,
+          69.8
+        ],
+        "net": 0.079,
+        "net_ci": [
+          -0.157,
+          0.314
+        ],
+        "days_with_pick": 57,
+        "days_with_pick_pct": 67.9
+      }
+    },
+    "bar": "a daily policy becomes a promotion CANDIDATE only at >=60% profitable AND net>0 on >=30 forward days (its own rule, 2026-10-16), and real money is judged on the quality yardstick (net>0, PF>=1.3, >=55% weeks green; 2026-10-21); the 2026-09-23 backtest put 'best rule each day' at 54.5% / -0.112R on TEST (Jul-Sep), decaying month by month"
+  },
+  "backtest_fade": {
+    "file": "unified_20261102_trades.json",
+    "run_date": "2026-11-02",
+    "age_days": 45,
+    "freshness": "fresh",
+    "rule": "range_reversion_short 4h + vol_spike>=1.5",
+    "all": {
+      "n": 39,
+      "prof_pct": 66.7,
+      "net": 0.028
+    },
+    "by_month": {
+      "2026-05": {
+        "n": 1,
+        "prof_pct": 100.0,
+        "net": 1.486
+      },
+      "2026-06": {
+        "n": 3,
+        "prof_pct": 100.0,
+        "net": 0.674
+      },
+      "2026-07": {
+        "n": 16,
+        "prof_pct": 62.5,
+        "net": -0.075
+      },
+      "2026-08": {
+        "n": 8,
+        "prof_pct": 50.0,
+        "net": -0.274
+      },
+      "2026-09": {
+        "n": 6,
+        "prof_pct": 50.0,
+        "net": -0.381
+      },
+      "2026-10": {
+        "n": 5,
+        "prof_pct": 100.0,
+        "net": 0.649
+      }
+    },
+    "latest_month": "2026-10",
+    "latest": {
+      "n": 5,
+      "prof_pct": 100.0,
+      "net": 0.649
+    },
+    "prior_months": {
+      "n": 34,
+      "prof_pct": 61.8,
+      "net": -0.064
+    },
+    "fading": false,
+    "note": "backtest = simulated trades on ~30 symbols (same rule, same trade_sim); ~17/month vs ~3 live, so this is the early warning. Treat a STALE file as no information."
+  },
+  "coverage": {
+    "days": 30,
+    "ledger_since": "2026-10-12T04:00Z",
+    "closes_expected": 180,
+    "closes_ok": 179,
+    "closes_logged": 180,
+    "ok_pct": 99.4,
+    "scans_with_any_setup": 106
+  },
+  "recommendations_open": [
+    {
+      "id": "R-2026-11-16-1",
+      "date": "2026-11-16",
+      "claim": "Shorts only deserves further research as a daily-policy candidate.",
+      "test": "Run the fixed policy in unified_backtest.py with chronological train/test and costs included. Require held-out hit rate >=60% on >=30 trades, net>0, PF>=1.3 and >=55% weeks green. Continue shadow observation under its own forward clock.",
+      "would_be_wrong_if": "The held-out test misses any stated threshold; drop the promotion proposal.",
+      "lane": "research",
+      "status": "open",
+      "grades": []
+    }
+  ],
+  "previous_review": {
+    "date": "2026-11-16",
+    "forward_test_1": {
+      "n": 6,
+      "prof_pct": 83.3,
+      "net": 0.374,
+      "decision": "BUILDING (6/30) \u2014 no decision yet; the rule stays frozen"
+    },
+    "band": {
+      "n": 6,
+      "prof_pct": 83.3,
+      "net": 0.374,
+      "status": "BUILDING"
+    },
+    "paper_test_2": {
+      "k56": {
+        "n_weeks": 5,
+        "verdict": "BUILDING (5/26)"
+      },
+      "k91": {
+        "n_weeks": 5,
+        "verdict": "BUILDING (5/26)"
+      }
+    }
+  }
+}
