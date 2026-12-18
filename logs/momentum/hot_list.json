@@ -1,81 +1,49 @@
 {
-  "generated_utc": "2026-12-17T23:31:52.215297+00:00",
+  "generated_utc": "2026-12-18T12:29:48.521271+00:00",
   "market_regime": {
-    "regime": "risk_on",
+    "regime": "cautious",
     "metrics": {
-      "pct_declining": 16.0,
-      "median_change_pct": 3.34,
-      "btc_change_pct": 2.59,
-      "avg_funding_pct": -0.0077,
-      "large_decline_count": 4
+      "pct_declining": 60.0,
+      "median_change_pct": -0.47,
+      "btc_change_pct": -2.72,
+      "avg_funding_pct": -0.0168,
+      "large_decline_count": 6
     },
-    "detected_utc": "2026-12-17T23:31:52.214708+00:00",
+    "detected_utc": "2026-12-18T12:29:48.520836+00:00",
     "previous_regime": "risk_on"
   },
   "coins": [
     {
-      "symbol": "BTWUSDT",
-      "flagged_utc": "2026-12-16T02:11:39.542448+00:00",
-      "expires_utc": "2026-12-18T02:11:39.542448+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 3.3134,
-      "price_change_24h_pct": -15.3535,
-      "turnover_24h_usd": 35177138.664,
-      "funding_rate_pct": -0.059987,
-      "open_interest": 3232620.0,
-      "volume_acceleration": 0.9193658619133844,
-      "price_acceleration_pct": 12.3411
-    },
-    {
       "symbol": "SOXLUSDT",
-      "flagged_utc": "2026-12-17T23:31:52.214473+00:00",
-      "expires_utc": "2026-12-19T23:31:52.214473+00:00",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
       "trigger": "big_move",
       "all_triggers": [
         "big_move"
       ],
-      "last_price": 41.47,
-      "price_change_24h_pct": 12.7821,
-      "turnover_24h_usd": 834930407.3448,
-      "funding_rate_pct": 0.008114999999999999,
-      "open_interest": 3186251.86,
-      "volume_acceleration": 1.0759503578678233,
-      "price_acceleration_pct": -12.1051
-    },
-    {
-      "symbol": "ANTUSDT",
-      "flagged_utc": "2026-12-16T02:11:39.542448+00:00",
-      "expires_utc": "2026-12-18T02:11:39.542448+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 130.8,
-      "price_change_24h_pct": 4.832800000000001,
-      "turnover_24h_usd": 221653287.2256,
-      "funding_rate_pct": -0.050036000000000004,
-      "open_interest": 1092412.914,
-      "volume_acceleration": 1.135464487777962,
-      "price_acceleration_pct": -1.8785999999999987
+      "last_price": 43.67,
+      "price_change_24h_pct": 9.9169,
+      "turnover_24h_usd": 879430764.5872,
+      "funding_rate_pct": 0.013087,
+      "open_interest": 3032970.86,
+      "volume_acceleration": 1.0532982831274735,
+      "price_acceleration_pct": -2.8651999999999997
     },
     {
       "symbol": "EDENUSDT",
-      "flagged_utc": "2026-12-16T15:17:15.511670+00:00",
-      "expires_utc": "2026-12-18T15:17:15.511670+00:00",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.06247,
-      "price_change_24h_pct": -4.3338,
-      "turnover_24h_usd": 82918663.4955,
-      "funding_rate_pct": -0.05350799999999999,
-      "open_interest": 61378058.0,
-      "volume_acceleration": 0.44832125758097796,
-      "price_acceleration_pct": -60.803
+      "last_price": 0.06841,
+      "price_change_24h_pct": 21.3588,
+      "turnover_24h_usd": 30651792.4995,
+      "funding_rate_pct": -0.059592,
+      "open_interest": 61992860.0,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
     },
     {
       "symbol": "SKHYNIXUSDT",
@@ -110,54 +78,6 @@
       "price_acceleration_pct": -14.643400000000002
     },
     {
-      "symbol": "MEMEUSDT",
-      "flagged_utc": "2026-12-16T02:11:39.542448+00:00",
-      "expires_utc": "2026-12-18T02:11:39.542448+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 0.0003465,
-      "price_change_24h_pct": -5.0944,
-      "turnover_24h_usd": 38477109.6328,
-      "funding_rate_pct": -0.16178,
-      "open_interest": 11691512340.0,
-      "volume_acceleration": null,
-      "price_acceleration_pct": null
-    },
-    {
-      "symbol": "BANKUSDT",
-      "flagged_utc": "2026-12-16T02:11:39.542448+00:00",
-      "expires_utc": "2026-12-18T02:11:39.542448+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 0.01169,
-      "price_change_24h_pct": 20.0205,
-      "turnover_24h_usd": 34482141.3139,
-      "funding_rate_pct": -0.366988,
-      "open_interest": 126622420.0,
-      "volume_acceleration": null,
-      "price_acceleration_pct": null
-    },
-    {
-      "symbol": "TQQQUSDT",
-      "flagged_utc": "2026-12-16T02:11:39.542448+00:00",
-      "expires_utc": "2026-12-18T02:11:39.542448+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 42.62,
-      "price_change_24h_pct": -3.5964000000000005,
-      "turnover_24h_usd": 23941014.9514,
-      "funding_rate_pct": 0.055151,
-      "open_interest": 141734.42,
-      "volume_acceleration": 1.1596190494075522,
-      "price_acceleration_pct": -0.0515999999999992
-    },
-    {
       "symbol": "BARDUSDT",
       "flagged_utc": "2026-12-17T05:39:11.376261+00:00",
       "expires_utc": "2026-12-19T05:39:11.376261+00:00",
@@ -175,35 +95,35 @@
     },
     {
       "symbol": "CLOUSDT",
-      "flagged_utc": "2026-12-17T23:31:52.214473+00:00",
-      "expires_utc": "2026-12-19T23:31:52.214473+00:00",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.05414,
-      "price_change_24h_pct": -19.0853,
-      "turnover_24h_usd": 66021731.0105,
-      "funding_rate_pct": 0.065345,
-      "open_interest": 51601670.0,
-      "volume_acceleration": 0.881984892144083,
-      "price_acceleration_pct": -2.2043
+      "last_price": 0.04307,
+      "price_change_24h_pct": -4.2036999999999995,
+      "turnover_24h_usd": 33163634.855,
+      "funding_rate_pct": 0.130289,
+      "open_interest": 45608282.0,
+      "volume_acceleration": 0.5023139252396412,
+      "price_acceleration_pct": -14.8816
     },
     {
       "symbol": "NOTUSDT",
-      "flagged_utc": "2026-12-17T23:31:52.214473+00:00",
-      "expires_utc": "2026-12-19T23:31:52.214473+00:00",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.0003103,
-      "price_change_24h_pct": 39.272800000000004,
-      "turnover_24h_usd": 100822247.6503,
-      "funding_rate_pct": -0.30996999999999997,
-      "open_interest": 13970374200.0,
-      "volume_acceleration": 1.0608694646596881,
-      "price_acceleration_pct": -6.598299999999995
+      "last_price": 0.0002816,
+      "price_change_24h_pct": -18.068,
+      "turnover_24h_usd": 38687053.1271,
+      "funding_rate_pct": -0.288063,
+      "open_interest": 14951290320.0,
+      "volume_acceleration": 0.38371544008109487,
+      "price_acceleration_pct": -21.204800000000002
     },
     {
       "symbol": "ETHUSDT",
@@ -266,6 +186,38 @@
       "turnover_24h_usd": 24114365.7942,
       "funding_rate_pct": -0.831066,
       "open_interest": 6609674.0,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
+    },
+    {
+      "symbol": "MNTUSDT",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
+      "trigger": "volume_acceleration",
+      "all_triggers": [
+        "volume_acceleration"
+      ],
+      "last_price": 0.1887,
+      "price_change_24h_pct": -6.537800000000001,
+      "turnover_24h_usd": 100254025.0475,
+      "funding_rate_pct": 0.01,
+      "open_interest": 69232229.2,
+      "volume_acceleration": 3.902877307557202,
+      "price_acceleration_pct": 3.939800000000001
+    },
+    {
+      "symbol": "EGLDUSDT",
+      "flagged_utc": "2026-12-18T12:29:48.520623+00:00",
+      "expires_utc": "2026-12-20T12:29:48.520623+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 2.412,
+      "price_change_24h_pct": 15.021399999999998,
+      "turnover_24h_usd": 41011377.6241,
+      "funding_rate_pct": -0.17432,
+      "open_interest": 2134030.84,
       "volume_acceleration": null,
       "price_acceleration_pct": null
     }
