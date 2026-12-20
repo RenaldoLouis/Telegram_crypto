@@ -1,0 +1,157 @@
+{
+  "run_timestamp_utc": "2026-12-20T15:11:50.188746+00:00",
+  "run_tag": "20261220_1511",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "cautious",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 2,
+    "daily_picks": 0
+  },
+  "setups": [
+    {
+      "symbol": "ENAUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.1261025,
+      "entry_high": 0.1267175,
+      "stop_loss": 0.1238075,
+      "target_1": 0.12836187,
+      "target_2": 0.131615,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.1247 low, RSI 28.2, ADX 33.6"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "cautious",
+      "interest_score": 2.0,
+      "rank": 1,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 49.18,
+          "rsi": 62.95,
+          "macd": 0.006164,
+          "macd_hist": 0.000239,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.2,
+          "range_pct": 27.48
+        },
+        "tf_1h": {
+          "adx": 33.57,
+          "rsi": 28.16,
+          "macd": 0.000261,
+          "macd_hist": -0.000684,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.5,
+          "range_pct": 11.79
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1797778800000,
+        "score": 2,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": true,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    },
+    {
+      "symbol": "WOOUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.00874385,
+      "entry_high": 0.00881615,
+      "stop_loss": 0.00839982,
+      "target_1": 0.00911,
+      "target_2": 0.00954036,
+      "predicted_rr": 0.868,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.0086 low, RSI 48.3, ADX 42.5"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "cautious",
+      "interest_score": 0.0,
+      "rank": 2,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 25.74,
+          "rsi": 20.88,
+          "macd": -0.000879,
+          "macd_hist": -0.000372,
+          "trend": "bearish",
+          "ema20_dist_atr": 2.56,
+          "range_pct": 52.2
+        },
+        "tf_1h": {
+          "adx": 42.45,
+          "rsi": 48.3,
+          "macd": -0.000545,
+          "macd_hist": 8.7e-05,
+          "trend": "bearish",
+          "ema20_dist_atr": 1.58,
+          "range_pct": 16.32
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1797778800000,
+        "score": 3,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": true,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": true,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
