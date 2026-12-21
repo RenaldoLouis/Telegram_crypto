@@ -1,4 +1,4 @@
-# Paper tournament — tournament_v1 (2026-12-21 00:10 UTC)
+# Paper tournament — tournament_v1 (2026-12-21 06:18 UTC)
 
 Pre-registration: `logs/backtest_reports/prereg_tournament_20261026.md` · rules_hash `ce6337a4bd97ea7c` · paper only, no orders.
 
@@ -16,7 +16,7 @@ Week = Mon–Sun ending 2026-12-20. Entrants and controls are at 10% volatility;
 | random control 2 | control | -0.46% | -7.62% | 7.62% | — | 0/7 | control |
 | random control 3 | control | -0.95% | -7.08% | 7.91% | — | 2/7 | control |
 | paper #3 blend | own clock | +0.18% | -1.04% | 3.70% | — | 3/7 | RUNNING |
-| paper #2 momentum k56 | own clock | — | +35.57% | 0.00% | — | 6/6 | 10/26 weeks |
-| paper #2 momentum k91 | own clock | — | +19.42% | 0.00% | — | 6/6 | 10/26 weeks |
+| paper #2 momentum k56 | own clock | -3.01% | +32.56% | 3.01% | — | 6/7 | 11/26 weeks |
+| paper #2 momentum k91 | own clock | -4.82% | +14.60% | 4.82% | — | 6/7 | 11/26 weeks |
 | daily book | own clock | -0.89% | +9.22% | 0.89% | — | 5/7 | 145 trades scored |
 | checklist ≥ 5 | own clock | -1.83% | +3.10% | 1.83% | — | 5/7 | 79/30 scored |
