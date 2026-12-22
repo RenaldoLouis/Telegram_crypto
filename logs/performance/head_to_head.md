@@ -1,6 +1,6 @@
 # Head-to-Head: Mechanical vs Claude
 
-Total evaluated trades: 1197
+Total evaluated trades: 1215
 Cost model: 0.170% round-trip (fee 0.055% + slippage 0.030% ×2) + funding; net = gross − cost.
 Every expectancy / PF below is the MANAGED trade (50% at T1, BE/+0.3R trail, rest to T2/expiry) — the same definition as unified_backtest (pinned 2026-10-08). win% is the legacy full-position win.
 
@@ -12,8 +12,8 @@ Quality yardstick (2026-10-21, replaced the ≥70% hit-rate bar): **net exp > 0 
 |---|---|---|---|---|---|---|
 | claude | 299 | 32.1% | **39.8% [34–45]** | -0.123 | **-0.195** | 0.67 |
 | mechanical | 54 | 55.6% | **61.1% [48–73]** | +0.011 | **-0.048** | 0.88 |
-| shadow | 707 | 48.1% | **56.4% [53–60]** | +0.043 | **+0.003** | 1.01 |
-| watch | 137 | 34.3% | **50.4% [42–59]** | -0.092 | **-0.131** | 0.71 |
+| shadow | 723 | 48.7% | **57.0% [53–60]** | +0.052 | **+0.011** | 1.03 |
+| watch | 139 | 33.8% | **50.4% [42–58]** | -0.094 | **-0.134** | 0.70 |
 
 ## WATCH lane — promotion watch (paper-tracked, NOT in the edge book; v2 era only)
 
@@ -21,11 +21,11 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 
 | watch signal | n | win% | **profitable%** | gross exp (R) | **net exp (R)** | net PF | weeks+ | status |
 |---|---|---|---|---|---|---|---|---|
-| failed_breakout_short | 125 | 65.6% | **72.8% [64–80]** | +0.326 | **+0.308** | 2.23 | 75% | ✅ PROMOTABLE — review for EXECUTE |
-| trend_pullback_short | 217 | 52.1% | **61.8% [55–68]** | +0.183 | **+0.152** | 1.45 | 62% | ✅ PROMOTABLE — review for EXECUTE |
-| range_reversion_short | 10 | 30.0% | **60.0% [31–83]** | -0.060 | **-0.083** | 0.80 | 60% | building (10/30) |
-| rsi_bounce_long | 129 | 42.6% | **46.5% [38–55]** | -0.140 | **-0.164** | 0.60 | 36% | ✗ below bar |
-| liquidity_sweep_long | 223 | 38.6% | **49.3% [43–56]** | -0.116 | **-0.181** | 0.66 | 31% | ✗ below bar |
+| failed_breakout_short | 130 | 66.2% | **73.8% [66–81]** | +0.329 | **+0.310** | 2.28 | 75% | ✅ PROMOTABLE — review for EXECUTE |
+| trend_pullback_short | 218 | 52.3% | **61.9% [55–68]** | +0.183 | **+0.151** | 1.45 | 62% | ✅ PROMOTABLE — review for EXECUTE |
+| range_reversion_short | 12 | 25.0% | **58.3% [32–81]** | -0.094 | **-0.125** | 0.71 | 50% | building (12/30) |
+| liquidity_sweep_long | 231 | 39.8% | **50.2% [44–57]** | -0.094 | **-0.159** | 0.70 | 31% | ✗ below bar |
+| rsi_bounce_long | 131 | 42.7% | **46.6% [38–55]** | -0.135 | **-0.159** | 0.60 | 36% | ✗ below bar |
 | range_reversion_long | 13 | 30.8% | **30.8% [13–58]** | -0.449 | **-0.591** | 0.29 | 33% | building (13/30) |
 
 ## By signal backing (gross → net of cost)
@@ -52,30 +52,30 @@ Bar to promote a watch signal into the gated EXECUTE book: **net exp > 0 · net 
 
 ## Eval engine v2 era (post-fix book — the one the quality yardstick is judged on)
 
-n=717 v2-scored trades. Pre-fix records are not comparable.
+n=735 v2-scored trades. Pre-fix records are not comparable.
 
 | source | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|
-| shadow | 707 | **+0.003** | 1.01 | 54% | 56.4% [53–60] | ✗ below bar |
-| watch | 10 | **-0.083** | 0.80 | 60% | 60.0% [31–83] | building (10/30) |
+| shadow | 723 | **+0.011** | 1.03 | 62% | 57.0% [53–60] | ✗ below bar |
+| watch | 12 | **-0.125** | 0.71 | 50% | 58.3% [32–81] | building (12/30) |
 
-_Forward-sample velocity: 10 surfaced v2 trades in 77 days (0.9/week) → ~22 more weeks to n=30 at this rate._
+_Forward-sample velocity: 12 surfaced v2 trades in 78 days (1.1/week) → ~17 more weeks to n=30 at this rate._
 
 | source | signal | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|---|
-| shadow | liquidity_sweep_long | 223 | **-0.181** | 0.66 | 31% | 49.3% [43–56] | ✗ below bar |
-| shadow | trend_pullback_short | 217 | **+0.152** | 1.45 | 62% | 61.8% [55–68] | ✅ PROMOTABLE — review for EXECUTE |
-| shadow | rsi_bounce_long | 129 | **-0.164** | 0.60 | 36% | 46.5% [38–55] | ✗ below bar |
-| shadow | failed_breakout_short | 125 | **+0.308** | 2.23 | 75% | 72.8% [64–80] | ✅ PROMOTABLE — review for EXECUTE |
+| shadow | liquidity_sweep_long | 231 | **-0.159** | 0.70 | 31% | 50.2% [44–57] | ✗ below bar |
+| shadow | trend_pullback_short | 218 | **+0.151** | 1.45 | 62% | 61.9% [55–68] | ✅ PROMOTABLE — review for EXECUTE |
+| shadow | rsi_bounce_long | 131 | **-0.159** | 0.60 | 36% | 46.6% [38–55] | ✗ below bar |
+| shadow | failed_breakout_short | 130 | **+0.310** | 2.28 | 75% | 73.8% [66–81] | ✅ PROMOTABLE — review for EXECUTE |
 | shadow | range_reversion_long | 13 | **-0.591** | 0.29 | 33% | 30.8% [13–58] | building (13/30) |
-| watch | range_reversion_short | 10 | **-0.083** | 0.80 | 60% | 60.0% [31–83] | building (10/30) |
+| watch | range_reversion_short | 12 | **-0.125** | 0.71 | 50% | 58.3% [32–81] | building (12/30) |
 
 ## Verdict
 **Mechanical LEADS on expectancy** (mechanical +0.011R vs claude -0.123R; n=54/299).
 ⚠️ CONCENTRATION: mechanical book is one-directional (short-only), 52/54 from a single signal — lead is not yet a broad edge. Do NOT flip PRIMARY_SOURCE until both directions and >1 signal have live data.
 
 ## Net-of-cost reality check
-- Whole book: gross -0.015R → **net -0.064R** (PF 0.86, n=1197)
+- Whole book: gross -0.010R → **net -0.059R** (PF 0.87, n=1215)
 - Mechanical: gross +0.011R → **net -0.048R** (n=54)
 - Signal-backed: gross -0.025R → **net -0.082R** (n=81) — the only cut that should be near a real net edge
-- **VERDICT: NOT DECIDABLE YET (10/30 trades)** — v2-era surfaced book (mechanical + watch; shadow excluded): n=10 trades = 9 independent bets, profitable 60.0% [31–83], net -0.083R, 95% CI of net per bet [-0.65, +0.69]R. Below 30 trades the sign of any lane is noise — including the all-era rows above.
+- **VERDICT: NOT DECIDABLE YET (12/30 trades)** — v2-era surfaced book (mechanical + watch; shadow excluded): n=12 trades = 10 independent bets, profitable 58.3% [32–81], net -0.125R, 95% CI of net per bet [-0.61, +0.58]R. Below 30 trades the sign of any lane is noise — including the all-era rows above.
