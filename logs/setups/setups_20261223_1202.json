@@ -1,0 +1,87 @@
+{
+  "run_timestamp_utc": "2026-12-23T12:02:03.937425+00:00",
+  "run_tag": "20261223_1202",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "risk_on",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 1,
+    "daily_picks": 0
+  },
+  "setups": [
+    {
+      "symbol": "BMTUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "entry_low": 0.0142275,
+      "entry_high": 0.0143205,
+      "stop_loss": 0.01405754,
+      "target_1": 0.01443634,
+      "target_2": 0.01470692,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 2,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "liquidity_sweep_long on 1h: swept 0.0143 low, RSI 30.3, ADX 19.4"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "liquidity_sweep_long",
+      "signal_tf": "1h",
+      "signal_expectancy": 0.51,
+      "signal_test_n": 341,
+      "regime": "risk_on",
+      "interest_score": 0.0,
+      "rank": 1,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 36.12,
+          "rsi": 55.67,
+          "macd": 0.000449,
+          "macd_hist": -3e-05,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.2,
+          "range_pct": 52.58
+        },
+        "tf_1h": {
+          "adx": 19.45,
+          "rsi": 30.29,
+          "macd": -0.00023,
+          "macd_hist": -0.000108,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.9,
+          "range_pct": 11.66
+        },
+        "backtested_signal": "liquidity_sweep_long"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1798027200000,
+        "score": 4,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": true,
+          "ma200_d": false,
+          "sd_zone": true,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": true,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
