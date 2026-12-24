@@ -1,0 +1,159 @@
+{
+  "run_timestamp_utc": "2026-12-24T16:02:27.169423+00:00",
+  "run_tag": "20261224_1602",
+  "model": "claude-sonnet-4-6",
+  "mechanical_model": "mechanical_v2",
+  "primary_source": "mechanical",
+  "regime": "risk_on",
+  "sources": {
+    "mechanical": 0,
+    "claude": 0,
+    "watch": 0,
+    "shadow": 2,
+    "daily_picks": 1
+  },
+  "setups": [
+    {
+      "symbol": "WLDUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "failed_breakout",
+      "entry_low": 0.26060435,
+      "entry_high": 0.26419565,
+      "stop_loss": 0.27529286,
+      "target_1": 0.250011,
+      "target_2": 0.23661428,
+      "predicted_rr": 0.961,
+      "confidence": "low",
+      "tf_confluence": 1,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "liquidity_sweep"
+        ],
+        "key_factor": "failed_breakout_short on 4h: failed breakout of 0.2713, RSI 64.0"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "failed_breakout_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.545,
+      "signal_test_n": 112,
+      "regime": "risk_on",
+      "interest_score": 0.0,
+      "rank": 1,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 47.15,
+          "rsi": 64.0,
+          "macd": 0.006387,
+          "macd_hist": 0.001396,
+          "trend": "bullish",
+          "ema20_dist_atr": 1.03,
+          "range_pct": 16.92
+        },
+        "tf_1h": {
+          "adx": 37.17,
+          "rsi": 59.72,
+          "macd": 0.003588,
+          "macd_hist": -0.000314,
+          "trend": "bullish",
+          "ema20_dist_atr": 0.4,
+          "range_pct": 7.54
+        },
+        "backtested_signal": "failed_breakout_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1798128000000,
+        "score": 3,
+        "points": {
+          "trend_4h": false,
+          "trend_1h": false,
+          "ma200_d": true,
+          "sd_zone": false,
+          "trendline": true,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": true,
+          "volume": false
+        },
+        "derivs_ok": true
+      },
+      "daily_pick": true,
+      "daily_pick_seq": 3
+    },
+    {
+      "symbol": "INITUSDT",
+      "direction": "short",
+      "timeframe": "intraday",
+      "setup_type": "trend_pullback",
+      "entry_low": 0.1900519,
+      "entry_high": 0.2009881,
+      "stop_loss": 0.250201,
+      "target_1": 0.15450925,
+      "target_2": 0.086158,
+      "predicted_rr": 0.75,
+      "confidence": "low",
+      "tf_confluence": 3,
+      "volume_confirmed": false,
+      "reasoning": {
+        "rules_applied": [
+          "validated_signal",
+          "trend_pullback"
+        ],
+        "key_factor": "trend_pullback_short on 4h: EMA20<EMA50, RSI 54.9, ADX 35.3, near EMA20"
+      },
+      "tier": "shadow",
+      "source": "shadow",
+      "signal_name": "trend_pullback_short",
+      "signal_tf": "4h",
+      "signal_expectancy": 0.526,
+      "signal_test_n": 152,
+      "regime": "risk_on",
+      "interest_score": 0.0,
+      "rank": 2,
+      "entry_indicators": {
+        "tf_4h": {
+          "adx": 35.34,
+          "rsi": 54.9,
+          "macd": -0.014353,
+          "macd_hist": 7.9e-05,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.37,
+          "range_pct": 121.38
+        },
+        "tf_1h": {
+          "adx": 7.39,
+          "rsi": 44.32,
+          "macd": -0.000921,
+          "macd_hist": -0.000166,
+          "trend": "bearish",
+          "ema20_dist_atr": 0.13,
+          "range_pct": 20.06
+        },
+        "backtested_signal": "trend_pullback_short"
+      },
+      "model": "shadow_v1",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1798128000000,
+        "score": 2,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": true,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": false,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
