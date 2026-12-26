@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-25T23:51:58.722981+00:00",
+  "generated_utc": "2026-12-26T05:39:23.278982+00:00",
   "market_regime": {
-    "regime": "neutral",
+    "regime": "cautious",
     "metrics": {
-      "pct_declining": 42.0,
-      "median_change_pct": 0.17,
-      "btc_change_pct": 1.23,
-      "avg_funding_pct": -0.0116,
+      "pct_declining": 62.0,
+      "median_change_pct": -1.25,
+      "btc_change_pct": -1.42,
+      "avg_funding_pct": -0.022,
       "large_decline_count": 5
     },
-    "detected_utc": "2026-12-25T23:51:58.722422+00:00",
+    "detected_utc": "2026-12-26T05:39:23.278617+00:00",
     "previous_regime": "neutral"
   },
   "coins": [
     {
       "symbol": "INITUSDT",
-      "flagged_utc": "2026-12-25T05:44:13.287250+00:00",
-      "expires_utc": "2026-12-27T05:44:13.287250+00:00",
+      "flagged_utc": "2026-12-26T05:39:23.278418+00:00",
+      "expires_utc": "2026-12-28T05:39:23.278418+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.20745,
-      "price_change_24h_pct": 12.7261,
-      "turnover_24h_usd": 69423287.6562,
-      "funding_rate_pct": -0.073575,
-      "open_interest": 37552872.0,
-      "volume_acceleration": 0.9726606718097713,
-      "price_acceleration_pct": 10.2544
+      "last_price": 0.21409,
+      "price_change_24h_pct": 3.3203000000000005,
+      "turnover_24h_usd": 36508916.2298,
+      "funding_rate_pct": -0.062873,
+      "open_interest": 32680982.0,
+      "volume_acceleration": 0.9082971923900045,
+      "price_acceleration_pct": 3.1216000000000004
     },
     {
       "symbol": "BTWUSDT",
@@ -252,6 +252,38 @@
       "open_interest": 38313173.0,
       "volume_acceleration": null,
       "price_acceleration_pct": null
+    },
+    {
+      "symbol": "MOVEUSDT",
+      "flagged_utc": "2026-12-26T05:39:23.278418+00:00",
+      "expires_utc": "2026-12-28T05:39:23.278418+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 0.004913,
+      "price_change_24h_pct": 33.3604,
+      "turnover_24h_usd": 19176402.1963,
+      "funding_rate_pct": -0.6837,
+      "open_interest": 626902005.0,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "flagged_utc": "2026-12-26T05:39:23.278418+00:00",
+      "expires_utc": "2026-12-28T05:39:23.278418+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 0.4918,
+      "price_change_24h_pct": 3.7552000000000003,
+      "turnover_24h_usd": 14077015.8079,
+      "funding_rate_pct": 0.061735,
+      "open_interest": 9253524.4,
+      "volume_acceleration": 1.0270836443699383,
+      "price_acceleration_pct": -6.389399999999998
     }
   ]
 }
