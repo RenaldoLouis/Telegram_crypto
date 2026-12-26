@@ -59,7 +59,7 @@ n=755 v2-scored trades. Pre-fix records are not comparable.
 | shadow | 743 | **+0.013** | 1.03 | 64% | 57.1% [54–61] | ✗ below bar |
 | watch | 12 | **-0.125** | 0.71 | 50% | 58.3% [32–81] | building (12/30) |
 
-_Forward-sample velocity: 12 surfaced v2 trades in 81 days (1.0/week) → ~17 more weeks to n=30 at this rate._
+_Forward-sample velocity: 12 surfaced v2 trades in 82 days (1.0/week) → ~17 more weeks to n=30 at this rate._
 
 | source | signal | n | **net exp (R)** | net PF | weeks+ | profitable% | status vs bar |
 |---|---|---|---|---|---|---|---|
