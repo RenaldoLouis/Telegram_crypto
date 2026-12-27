@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-26T23:33:04.039905+00:00",
+  "generated_utc": "2026-12-27T13:00:24.215633+00:00",
   "market_regime": {
-    "regime": "cautious",
+    "regime": "neutral",
     "metrics": {
-      "pct_declining": 70.0,
-      "median_change_pct": -1.25,
-      "btc_change_pct": -1.26,
-      "avg_funding_pct": -0.04,
-      "large_decline_count": 9
+      "pct_declining": 42.0,
+      "median_change_pct": 0.56,
+      "btc_change_pct": 1.08,
+      "avg_funding_pct": -0.0486,
+      "large_decline_count": 10
     },
-    "detected_utc": "2026-12-26T23:33:04.039452+00:00",
+    "detected_utc": "2026-12-27T13:00:24.215051+00:00",
     "previous_regime": "cautious"
   },
   "coins": [
@@ -46,22 +46,6 @@
       "price_acceleration_pct": 18.2259
     },
     {
-      "symbol": "ZECUSDT",
-      "flagged_utc": "2026-12-25T05:44:13.287250+00:00",
-      "expires_utc": "2026-12-27T05:44:13.287250+00:00",
-      "trigger": "big_move",
-      "all_triggers": [
-        "big_move"
-      ],
-      "last_price": 813.14,
-      "price_change_24h_pct": 12.729399999999998,
-      "turnover_24h_usd": 520673107.8056,
-      "funding_rate_pct": 0.01,
-      "open_interest": 150217.27,
-      "volume_acceleration": 1.0990640024899296,
-      "price_acceleration_pct": 4.320499999999999
-    },
-    {
       "symbol": "MSTRUSDT",
       "flagged_utc": "2026-12-25T13:31:53.276532+00:00",
       "expires_utc": "2026-12-27T13:31:53.276532+00:00",
@@ -76,22 +60,6 @@
       "open_interest": 244115.08,
       "volume_acceleration": 1.034731979897445,
       "price_acceleration_pct": -3.711099999999999
-    },
-    {
-      "symbol": "SKYAI1USDT",
-      "flagged_utc": "2026-12-25T05:44:13.287250+00:00",
-      "expires_utc": "2026-12-27T05:44:13.287250+00:00",
-      "trigger": "funding_squeeze",
-      "all_triggers": [
-        "funding_squeeze"
-      ],
-      "last_price": 0.0706,
-      "price_change_24h_pct": -23.2358,
-      "turnover_24h_usd": 60820582.2234,
-      "funding_rate_pct": -0.063722,
-      "open_interest": 52549890.0,
-      "volume_acceleration": 1.0099488192036923,
-      "price_acceleration_pct": -6.7149
     },
     {
       "symbol": "SUPERUSDT",
@@ -176,19 +144,19 @@
     },
     {
       "symbol": "MEUSDT",
-      "flagged_utc": "2026-12-26T23:33:04.039240+00:00",
-      "expires_utc": "2026-12-28T23:33:04.039240+00:00",
+      "flagged_utc": "2026-12-27T13:00:24.214827+00:00",
+      "expires_utc": "2026-12-29T13:00:24.214827+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.03215,
-      "price_change_24h_pct": 10.709299999999999,
-      "turnover_24h_usd": 21482867.2031,
-      "funding_rate_pct": -0.9683560000000001,
-      "open_interest": 65919354.0,
-      "volume_acceleration": null,
-      "price_acceleration_pct": null
+      "last_price": 0.02962,
+      "price_change_24h_pct": -7.3506,
+      "turnover_24h_usd": 7776764.3166,
+      "funding_rate_pct": -0.096408,
+      "open_interest": 49755100.0,
+      "volume_acceleration": 0.36199843545454696,
+      "price_acceleration_pct": -3.358699999999999
     },
     {
       "symbol": "IDUSDT",
@@ -224,17 +192,33 @@
     },
     {
       "symbol": "DYMUSDT",
-      "flagged_utc": "2026-12-26T23:33:04.039240+00:00",
-      "expires_utc": "2026-12-28T23:33:04.039240+00:00",
+      "flagged_utc": "2026-12-27T13:00:24.214827+00:00",
+      "expires_utc": "2026-12-29T13:00:24.214827+00:00",
       "trigger": "funding_squeeze",
       "all_triggers": [
         "funding_squeeze"
       ],
-      "last_price": 0.00874,
-      "price_change_24h_pct": 11.3375,
-      "turnover_24h_usd": 7270358.173,
-      "funding_rate_pct": -0.46353999999999995,
-      "open_interest": 143743493.8,
+      "last_price": 0.0093,
+      "price_change_24h_pct": 17.572599999999998,
+      "turnover_24h_usd": 9291850.0465,
+      "funding_rate_pct": -0.707176,
+      "open_interest": 145257224.9,
+      "volume_acceleration": 1.278045706332218,
+      "price_acceleration_pct": 6.235099999999997
+    },
+    {
+      "symbol": "SAHARAUSDT",
+      "flagged_utc": "2026-12-27T13:00:24.214827+00:00",
+      "expires_utc": "2026-12-29T13:00:24.214827+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 0.004534,
+      "price_change_24h_pct": 14.062800000000001,
+      "turnover_24h_usd": 15332255.8519,
+      "funding_rate_pct": -1.5879089999999998,
+      "open_interest": 510973872.0,
       "volume_acceleration": null,
       "price_acceleration_pct": null
     }
