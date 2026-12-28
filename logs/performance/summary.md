@@ -1,6 +1,6 @@
 # Performance Summary
-_Last updated: 2026-12-27 00:04 UTC_
-_Total runs evaluated: 733_
+_Last updated: 2026-12-28 00:17 UTC_
+_Total runs evaluated: 737_
 
 ## Overall Stats
 - Total setups: 401
@@ -11,7 +11,7 @@ _Total runs evaluated: 733_
 - Avg actual R:R: -0.11
 - Avg winning R:R: 1.17
 - Avg losing R:R: -0.82
-- _(EXECUTE book only — WATCH lane: 889 paper trades, 55.9% profitable, net -0.011R; excluded from every number above)_
+- _(EXECUTE book only — WATCH lane: 902 paper trades, 56.1% profitable, net -0.011R; excluded from every number above)_
 
 ### Partial Profit Model (50% at T1 + BE stop)
 - **Blended win rate: 45.6%** (115W / 137L)
