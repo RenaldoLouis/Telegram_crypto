@@ -1,4 +1,4 @@
-# Paper tournament — tournament_v1 (2026-12-28 17:58 UTC)
+# Paper tournament — tournament_v1 (2026-12-29 00:54 UTC)
 
 Pre-registration: `logs/backtest_reports/prereg_tournament_20261026.md` · rules_hash `ce6337a4bd97ea7c` · paper only, no orders.
 
@@ -8,9 +8,9 @@ Week = Mon–Sun ending 2026-12-27. Entrants and controls are at 10% volatility;
 
 | lane | role | week | since 11-02 | max DD | Sharpe | weeks green | status |
 |---|---|---|---|---|---|---|---|
-| 28-day momentum | entrant | -1.62% | +9.16% | 8.38% | 1.94 | 5/8 | stage 1 · week 8/13 |
-| new-listing short, BTC-hedged | entrant | +0.19% | -2.17% | 4.06% | -2.27 | 2/8 | stage 1 · week 8/13 |
-| BTC trend, long only | entrant | +0.00% | +0.00% | 0.00% | — | 0/8 | stage 1 · week 8/13 |
+| 28-day momentum | entrant | -1.62% | +9.16% | 8.38% | 1.94 | 5/8 | stage 1 · week 9/13 |
+| new-listing short, BTC-hedged | entrant | +0.19% | -2.17% | 4.06% | -2.27 | 2/8 | stage 1 · week 9/13 |
+| BTC trend, long only | entrant | +0.00% | +0.00% | 0.00% | — | 0/8 | stage 1 · week 9/13 |
 | funding carry 7d | entrant | -0.66% | -10.01% | 15.27% | -2.35 | 2/8 | KILLED 2026-12-15 |
 | random control 1 | control | +1.53% | -4.65% | 8.04% | -1.62 | 5/8 | control |
 | random control 2 | control | +0.41% | -7.21% | 7.80% | -6.95 | 1/8 | control |
@@ -18,5 +18,5 @@ Week = Mon–Sun ending 2026-12-27. Entrants and controls are at 10% volatility;
 | paper #3 blend | own clock | -1.08% | -2.12% | 4.35% | -1.69 | 3/8 | RUNNING |
 | paper #2 momentum k56 | own clock | -3.52% | +29.04% | 6.53% | 4.42 | 6/8 | 12/26 weeks |
 | paper #2 momentum k91 | own clock | -3.52% | +11.07% | 8.34% | 1.77 | 6/8 | 12/26 weeks |
-| daily book | own clock | +0.07% | +9.08% | 1.10% | 4.71 | 6/8 | 157 trades scored |
-| checklist ≥ 5 | own clock | -0.02% | +3.42% | 1.51% | 2.70 | 5/8 | 87/30 scored |
+| daily book | own clock | +1.40% | +10.41% | 1.10% | 5.56 | 6/8 | 160 trades scored |
+| checklist ≥ 5 | own clock | -0.55% | +2.89% | 2.04% | 2.20 | 5/8 | 88/30 scored |
