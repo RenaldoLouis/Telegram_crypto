@@ -1,4 +1,4 @@
-# Paper test #3 — 4-sleeve blend at 10% volatility (2026-12-30 00:23 UTC)
+# Paper test #3 — 4-sleeve blend at 10% volatility (2026-12-31 00:23 UTC)
 
 Pre-registration: `logs/backtest_reports/prereg_blend_paper_20261025.md` · version `blend4_v1` · rules_hash `3036d78205331e63` · paper only, no orders.
 
@@ -6,7 +6,7 @@ Pre-registration: `logs/backtest_reports/prereg_blend_paper_20261025.md` · vers
 
 **Status: RUNNING** — 1/6 full months
 
-Scored days 66 (2026-10-25 → 2026-12-29) · net **-0.55%** of capital · Sharpe -0.29 · max drawdown 5.21%
+Scored days 67 (2026-10-25 → 2026-12-30) · net **-0.20%** of capital · Sharpe -0.11 · max drawdown 5.21%
 
 | month | net | |
 |---|---|---|
@@ -25,6 +25,6 @@ Scored days 66 (2026-10-25 → 2026-12-29) · net **-0.55%** of capital · Sharp
 | 2026-12-13 | -1.76% | 7 |
 | 2026-12-20 | +0.18% | 7 |
 | 2026-12-27 | -1.08% | 7 |
-| 2027-01-03 | -0.84% | 2 |
+| 2027-01-03 | -0.49% | 3 |
 
 Weights recorded more than 6 h after the close: 2026-10-26, 2026-11-03, 2026-11-04, 2026-11-05, 2026-11-11, 2026-11-14, 2026-11-15, 2026-11-21, 2026-11-24, 2026-11-25, 2026-11-28, 2026-11-29, 2026-12-02, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-08, 2026-12-09, 2026-12-12, 2026-12-13, 2026-12-22, 2026-12-24, 2026-12-27, 2026-12-28. Days scored after a gap: none.
