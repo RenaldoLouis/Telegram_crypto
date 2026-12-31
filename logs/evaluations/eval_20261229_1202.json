@@ -1,0 +1,47 @@
+{
+  "run_tag": "20261229_1202",
+  "run_timestamp_utc": "2026-12-29T12:02:05.114431+00:00",
+  "model": "claude-sonnet-4-6",
+  "regime": "neutral",
+  "evaluated_at_utc": "2026-12-31T00:16:46.893858+00:00",
+  "results": [
+    {
+      "status": "gap_skipped",
+      "reason": "first open 0.00805 already beyond stop 0.00805625",
+      "symbol": "DYMUSDT",
+      "direction": "long",
+      "timeframe": "scalp",
+      "setup_type": "liquidity_sweep",
+      "confidence": "low",
+      "predicted_rr": 0.75,
+      "tf_confluence": 1,
+      "rank": 2,
+      "rules_applied": [
+        "validated_signal",
+        "liquidity_sweep"
+      ],
+      "regime": "neutral",
+      "interest_score": null,
+      "source": "shadow",
+      "backtested_signal": "liquidity_sweep_long",
+      "signal_name": "liquidity_sweep_long",
+      "checklist": {
+        "version": "v1",
+        "t_ms": 1798545600000,
+        "score": 2,
+        "points": {
+          "trend_4h": true,
+          "trend_1h": false,
+          "ma200_d": false,
+          "sd_zone": false,
+          "trendline": false,
+          "btc_4h": true,
+          "funding": false,
+          "oi_trapped": false,
+          "volume": false
+        },
+        "derivs_ok": true
+      }
+    }
+  ]
+}
