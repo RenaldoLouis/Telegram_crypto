@@ -1,33 +1,33 @@
 {
-  "generated_utc": "2026-12-31T20:52:38.375272+00:00",
+  "generated_utc": "2027-01-01T21:15:42.057720+00:00",
   "market_regime": {
     "regime": "neutral",
     "metrics": {
-      "pct_declining": 42.0,
-      "median_change_pct": 0.57,
-      "btc_change_pct": 1.78,
-      "avg_funding_pct": -0.0328,
-      "large_decline_count": 11
+      "pct_declining": 44.0,
+      "median_change_pct": 0.32,
+      "btc_change_pct": -1.7,
+      "avg_funding_pct": -0.0006,
+      "large_decline_count": 6
     },
-    "detected_utc": "2026-12-31T20:52:38.374631+00:00",
-    "previous_regime": "risk_on"
+    "detected_utc": "2027-01-01T21:15:42.057037+00:00",
+    "previous_regime": "neutral"
   },
   "coins": [
     {
       "symbol": "MAGMAUSDT",
-      "flagged_utc": "2026-12-31T20:52:38.374328+00:00",
-      "expires_utc": "2027-01-02T20:52:38.374328+00:00",
+      "flagged_utc": "2027-01-01T21:15:42.056809+00:00",
+      "expires_utc": "2027-01-03T21:15:42.056809+00:00",
       "trigger": "big_move",
       "all_triggers": [
         "big_move"
       ],
-      "last_price": 2.3271,
-      "price_change_24h_pct": -43.349199999999996,
-      "turnover_24h_usd": 417236262.3878,
+      "last_price": 3.3694,
+      "price_change_24h_pct": 42.964999999999996,
+      "turnover_24h_usd": 240844850.1854,
       "funding_rate_pct": 0.005,
-      "open_interest": 4712191.0,
-      "volume_acceleration": 0.6402688707246611,
-      "price_acceleration_pct": 37.323699999999995
+      "open_interest": 5127717.0,
+      "volume_acceleration": 0.5772385382015213,
+      "price_acceleration_pct": -0.3841999999999999
     },
     {
       "symbol": "BTWUSDT",
@@ -218,6 +218,22 @@
       "turnover_24h_usd": 23688619.8446,
       "funding_rate_pct": -0.327206,
       "open_interest": 11476986.0,
+      "volume_acceleration": null,
+      "price_acceleration_pct": null
+    },
+    {
+      "symbol": "BICOUSDT",
+      "flagged_utc": "2027-01-01T21:15:42.056809+00:00",
+      "expires_utc": "2027-01-03T21:15:42.056809+00:00",
+      "trigger": "funding_squeeze",
+      "all_triggers": [
+        "funding_squeeze"
+      ],
+      "last_price": 0.008975,
+      "price_change_24h_pct": 31.4825,
+      "turnover_24h_usd": 49635749.8789,
+      "funding_rate_pct": -0.21164999999999998,
+      "open_interest": 207448715.7,
       "volume_acceleration": null,
       "price_acceleration_pct": null
     }
