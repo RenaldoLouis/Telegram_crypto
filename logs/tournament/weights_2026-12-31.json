@@ -1,0 +1,133 @@
+{
+ "day": "2026-12-31",
+ "decided_at_utc": "2027-01-01T00:00:00+00:00",
+ "computed_at_utc": "2027-01-01T00:27:06.037801+00:00",
+ "late_hours": 0.45,
+ "version": "tournament_v1",
+ "rules_hash": "ce6337a4bd97ea7c",
+ "lanes": {
+  "mom28": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "AKEUSDT": -0.0214666667,
+    "BTWUSDT": -0.0214666667,
+    "EVAAUSDT": -0.0214666667,
+    "FIGHTUSDT": 0.0214666667,
+    "INITUSDT": 0.0214666667,
+    "MNTUSDT": -0.0214666667,
+    "OUSDT": -0.0214666667,
+    "POWERUSDT": 0.0214666667,
+    "RIVERUSDT": 0.0214666667,
+    "SKYAI1USDT": 0.0214666667,
+    "STRKUSDT": 0.0214666667,
+    "WLFIUSDT": -0.0214666667
+   }
+  },
+  "listing_short": {
+   "n_positions": 3,
+   "gross": 0.06774000000000001,
+   "net_exposure": 0.0,
+   "weights": {
+    "BTCUSDT": 0.03387,
+    "IDOLUSDT": -0.016935,
+    "STRNUSDT": -0.016935
+   }
+  },
+  "btc_trend": {
+   "n_positions": 0,
+   "gross": 0.0,
+   "net_exposure": 0.0,
+   "weights": {}
+  },
+  "carry7": {
+   "n_positions": 24,
+   "gross": 0.49275,
+   "net_exposure": 0.0,
+   "weights": {
+    "1000PEPEUSDT": 0.02053125,
+    "ADAUSDT": 0.02053125,
+    "AKEUSDT": -0.02053125,
+    "BLESSUSDT": -0.02053125,
+    "BTWUSDT": 0.02053125,
+    "EDENUSDT": 0.02053125,
+    "ENAUSDT": -0.02053125,
+    "EVAAUSDT": -0.02053125,
+    "FARTCOINUSDT": -0.02053125,
+    "INITUSDT": 0.02053125,
+    "MMTUSDT": 0.02053125,
+    "MNTUSDT": -0.02053125,
+    "ONDOUSDT": 0.02053125,
+    "OUSDT": 0.02053125,
+    "PIEVERSEUSDT": -0.02053125,
+    "POWERUSDT": -0.02053125,
+    "RIVERUSDT": -0.02053125,
+    "STRKUSDT": 0.02053125,
+    "TRUMPUSDT": 0.02053125,
+    "USELESSUSDT": -0.02053125,
+    "VVVUSDT": -0.02053125,
+    "WLDUSDT": 0.02053125,
+    "WLFIUSDT": 0.02053125,
+    "ZROUSDT": -0.02053125
+   }
+  },
+  "random_1": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "ARBUSDT": -0.0214666667,
+    "ENAUSDT": -0.0214666667,
+    "LITUSDT": -0.0214666667,
+    "NEARUSDT": -0.0214666667,
+    "OPUSDT": 0.0214666667,
+    "POWERUSDT": 0.0214666667,
+    "QNTUSDT": 0.0214666667,
+    "RIVERUSDT": 0.0214666667,
+    "SKYAI1USDT": 0.0214666667,
+    "TRUMPUSDT": 0.0214666667,
+    "USELESSUSDT": -0.0214666667,
+    "WLDUSDT": -0.0214666667
+   }
+  },
+  "random_2": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "AVAXUSDT": 0.0214666667,
+    "BCHUSDT": -0.0214666667,
+    "EDENUSDT": -0.0214666667,
+    "ETHUSDT": 0.0214666667,
+    "ICNTUSDT": 0.0214666667,
+    "INJUSDT": 0.0214666667,
+    "LITUSDT": -0.0214666667,
+    "ONDOUSDT": -0.0214666667,
+    "SOLUSDT": -0.0214666667,
+    "USELESSUSDT": 0.0214666667,
+    "WLFIUSDT": -0.0214666667,
+    "ZECUSDT": 0.0214666667
+   }
+  },
+  "random_3": {
+   "n_positions": 12,
+   "gross": 0.2576,
+   "net_exposure": 0.0,
+   "weights": {
+    "AKEUSDT": 0.0214666667,
+    "ALGOUSDT": -0.0214666667,
+    "ARBUSDT": 0.0214666667,
+    "DOGEUSDT": -0.0214666667,
+    "DOTUSDT": -0.0214666667,
+    "EDENUSDT": 0.0214666667,
+    "INITUSDT": -0.0214666667,
+    "LINKUSDT": -0.0214666667,
+    "ONDOUSDT": 0.0214666667,
+    "PONSUSDT": 0.0214666667,
+    "POWERUSDT": 0.0214666667,
+    "SKYAI1USDT": -0.0214666667
+   }
+  }
+ }
+}
